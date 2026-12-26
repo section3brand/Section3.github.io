@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SECTION 3 — Drop 03 | Editorial Storefront</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3f0f6;
+      --surface: rgba(255, 253, 255, 0.72);
+      --surface-strong: rgba(255, 253, 255, 0.88);
+      --ink: #2b2733;
+      --muted: #6c657a;
+      --hairline: rgba(91, 79, 114, 0.16);
+      --accent: #7e6b9c;
+      --accent-soft: rgba(126, 107, 156, 0.14);
+      --accent-glow: rgba(154, 134, 186, 0.26);
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-pill: 999px;
+      --shadow: 0 18px 46px rgba(56, 46, 74, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 14% 12%, rgba(190, 174, 219, 0.36), transparent 44%),
+        radial-gradient(circle at 86% 18%, rgba(235, 224, 214, 0.55), transparent 48%),
+        radial-gradient(circle at 50% 92%, rgba(169, 152, 198, 0.24), transparent 55%),
+        var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 22px 72px;
+    }
+
+    /* Top Nav */
+    header.topbar {
+      position: sticky;
+      top: 14px;
+      z-index: 30;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 18px;
+      border-radius: var(--radius-pill);
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--hairline);
+      box-shadow: 0 10px 30px rgba(43, 39, 51, 0.06);
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .brand-mark {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+    }
+
+    .brand-tag {
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    nav.nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    nav.nav-links a,
+    .btn {
+      font-size: 0.8rem;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      color: var(--ink);
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      border: 1px solid transparent;
+      background: transparent;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+
+    nav.nav-links a:hover,
+    .btn-ghost:hover {
+      background: var(--accent-soft);
+      border-color: var(--hairline);
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+      font-weight: 500;
+    }
+
+    .btn-accent:hover {
+      filter: brightness(1.06);
+    }
+
+    /* Hero */
+    .hero {
+      margin-top: 26px;
+      padding: 36px 32px;
+      border-radius: var(--radius-lg);
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--hairline);
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -10% -45% -10%;
+      height: 260px;
+      background: radial-gradient(ellipse at center, var(--accent-glow), transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      font-weight: 500;
+      line-height: 1.02;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-sub {
+      margin: 12px 0 0;
+      max-width: 58ch;
+      color: var(--muted);
+      font-size: 0.96rem;
+      line-height: 1.6;
+    }
+
+    .countdown {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .cd-box {
+      min-width: 68px;
+      padding: 10px 12px;
+      border-radius: var(--radius-md);
+      background: var(--surface-strong);
+      border: 1px solid var(--hairline);
+      text-align: center;
+    }
+
+    .cd-num {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.55rem;
+      font-weight: 600;
+      line-height: 1.1;
+    }
+
+    .cd-lbl {
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* Rack Controls */
+    .rack-bar {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .filter-pills,
+    .motion-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .pill {
+      padding: 7px 13px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--hairline);
+      background: rgba(255, 255, 255, 0.55);
+      color: var(--muted);
+      font-size: 0.78rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .pill.active,
+    .pill:hover {
+      background: var(--accent-soft);
+      color: var(--ink);
+      border-color: rgba(126, 107, 156, 0.4);
+    }
+
+    /* Sliding Garment Rack */
+    .rack-viewport {
+      margin-top: 16px;
+      overflow: hidden;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--hairline);
+      background: rgba(255, 255, 255, 0.44);
+      mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+      position: relative;
+      z-index: 1;
+    }
+
+    .rack-track {
+      display: flex;
+      gap: 14px;
+      padding: 16px;
+      width: max-content;
+      animation: rackScroll var(--rack-duration, 34s) linear infinite;
+    }
+
+    .rack-track.paused { animation-play-state: paused; }
+
+    @keyframes rackScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .rack-item {
+      width: 220px;
+      flex: 0 0 auto;
+      padding: 16px;
+      border-radius: var(--radius-md);
+      background: var(--surface-strong);
+      border: 1px solid var(--hairline);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .rack-cat {
+      font-size: 0.68rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .rack-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin: 0;
+    }
+
+    .rack-meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* Sections */
+    section.block {
+      margin-top: 38px;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 500;
+    }
+
+    .section-head p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 18px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      padding: 22px;
+      border-radius: var(--radius-lg);
+      background: var(--surface);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--hairline);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .card h3 {
+      margin: 4px 0 6px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 0.88rem;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 8px;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .slot-badge {
+      font-size: 0.72rem;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    /* Courtside Capture */
+    .capture-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field label {
+      font-size: 0.74rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .field input {
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--hairline);
+      background: var(--surface-strong);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.9rem;
+    }
+
+    .status-msg {
+      font-size: 0.84rem;
+      color: var(--accent);
+      min-height: 1.2em;
+    }
+
+    /* Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(34, 29, 44, 0.34);
+      backdrop-filter: blur(6px);
+      display: none;
+      justify-content: flex-end;
+      z-index: 60;
+    }
+
+    .drawer-backdrop.open { display: flex; }
+
+    .drawer {
+      width: min(520px, 100vw);
+      height: 100%;
+      background: #f8f6fb;
+      border-left: 1px solid var(--hairline);
+      padding: 24px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .slot-row {
+      padding: 12px;
+      border-radius: 14px;
+      background: #fff;
+      border: 1px solid var(--hairline);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .slot-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .badge-live {
+      font-size: 0.68rem;
+      padding: 2px 8px;
+      border-radius: var(--radius-pill);
+      background: rgba(78, 145, 112, 0.14);
+      color: #2f6d4f;
+    }
+
+    .badge-staged {
+      font-size: 0.68rem;
+      padding: 2px 8px;
+      border-radius: var(--radius-pill);
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    textarea.export-box {
+      width: 100%;
+      min-height: 140px;
+      border-radius: 12px;
+      border: 1px solid var(--hairline);
+      padding: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.76rem;
+      background: #fff;
+      color: var(--ink);
+    }
+
+    footer {
+      margin-top: 48px;
+      padding: 22px 4px 8px;
+      border-top: 1px solid var(--hairline);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="#top">
+        <span class="brand-mark">SECTION 3</span>
+        <span class="brand-tag">Drop 03</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#rack">Rack</a>
+        <a href="#sides">Sides A &amp; B</a>
+        <a href="#gaming">Side C · 2K</a>
+        <a href="#courtside">Courtside</a>
+        <button class="btn btn-accent" id="openStagerBtn" type="button">Whop Link Stager</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-top">
+          <div>
+            <div class="eyebrow">Late Summer 2027 Guesstimate · Editorial Release</div>
+            <h1>Apparel, Swim &amp; 2K Stream Architecture.</h1>
+            <p class="hero-sub">
+              Soft-faded streetwear silhouettes paired with four stream-niched 2K digital packs.
+              Stage Whop checkout URLs locally in your browser, export when ready, and hold restock slots cleanly.
+            </p>
+          </div>
+          <div class="countdown" aria-label="Drop 03 countdown">
+            <div class="cd-box"><span class="cd-num" id="cdDays">--</span><span class="cd-lbl">Days</span></div>
+            <div class="cd-box"><span class="cd-num" id="cdHours">--</span><span class="cd-lbl">Hrs</span></div>
+            <div class="cd-box"><span class="cd-num" id="cdMins">--</span><span class="cd-lbl">Min</span></div>
+          </div>
+        </div>
+
+        <div class="rack-bar" id="rack">
+          <div class="filter-pills" role="group" aria-label="Filter garment rack">
+            <button class="pill active" data-filter="all" type="button">All</button>
+            <button class="pill" data-filter="Shorts" type="button">Shorts</button>
+            <button class="pill" data-filter="Shirts" type="button">Shirts</button>
+            <button class="pill" data-filter="Pants" type="button">Pants</button>
+            <button class="pill" data-filter="Swimsuits" type="button">Swimsuits</button>
+            <button class="pill" data-filter="Hoodies" type="button">Hoodies</button>
+          </div>
+          <div class="motion-pills" role="group" aria-label="Rack motion controls">
+            <button class="pill" data-motion="calm" type="button">Calm</button>
+            <button class="pill active" data-motion="live" type="button">Live</button>
+            <button class="pill" data-motion="hold" type="button">Hold</button>
+          </div>
+        </div>
+
+        <div class="rack-viewport">
+          <div class="rack-track" id="rackTrack"></div>
+        </div>
+      </section>
+
+      <section class="block" id="sides">
+        <div class="section-head">
+          <h2>Sides A &amp; B · Apparel &amp; Summer/Swim</h2>
+          <p>Waitlist-ready slots until late-summer 2027 restock.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <div>
+              <div class="rack-cat">Side A · Core Streetwear</div>
+              <h3>Heavyweight Shorts, Shirts &amp; Pants</h3>
+              <p>Relaxed draping, muted amethyst wash, and tonal embroidery built for daily rotation and tunnel walkouts.</p>
+            </div>
+            <div class="card-footer">
+              <span class="slot-badge" data-slot-label="sideA_apparel">Slot: sideA_apparel</span>
+              <a class="btn btn-accent" data-whop-link="sideA_apparel" href="#courtside">Join Waitlist</a>
+            </div>
+          </article>
+          <article class="card">
+            <div>
+              <div class="rack-cat">Side B · Summer &amp; Swim</div>
+              <h3>Resort Sets &amp; Quick-Dry Swimsuits</h3>
+              <p>Breathable pool-to-court trunks, sheer cover layers, and matching summer sets staged for restock.</p>
+            </div>
+            <div class="card-footer">
+              <span class="slot-badge" data-slot-label="sideB_swim">Slot: sideB_swim</span>
+              <a class="btn btn-accent" data-whop-link="sideB_swim" href="#courtside">Join Waitlist</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="block" id="gaming">
+        <div class="section-head">
+          <h2>Side C · 2K Streaming Digital Lineup</h2>
+          <p>Four niched digital packs wired to Whop checkout slots.</p>
+        </div>
+        <div class="grid-4">
+          <article class="card">
+            <div>
+              <div class="rack-cat">Overlay · OBS / Streamlabs</div>
+              <h3>Rec HUD Overlay Pack</h3>
+              <p>Clean scoreboard frames, player cards, and low-opacity chat panels for 5v5 Rec broadcasts.</p>
+            </div>
+            <div class="card-footer">
+              <span class="slot-badge">sideC_hud</span>
+              <a class="btn btn-ghost" data-whop-link="sideC_hud" href="#courtside">Get Pack</a>
+            </div>
+          </article>
+          <article class="card">
+            <div>
+              <div class="rack-cat">Transitions · .WEBM</div>
+              <h3>Tunnel Walkout Stingers</h3>
+              <p>Arena-inspired stinger cuts with soft amethyst light leaks for BRB, lineup, and post-game swaps.</p>
+            </div>
+            <div class="card-footer">
+              <span class="slot-badge">sideC_stingers</span>
+              <a class="btn btn-ghost" data-whop-link="sideC_stingers" href="#courtside">Get Pack</a>
+            </div>
+          </article>
+          <article class="card">
+            <div>
+              <div class="rack-cat">Planner · Template</div>
+              <h3>MyCareer Build Sheet</h3>
+              <p>Attribute calculators, badge checkpoints, and cap-breaker trackers formatted for stream overlays.</p>
+            </div>
+            <div class="card-footer">
+              <span class="slot-badge">sideC_build</span>
+              <a class="btn btn-ghost" data-whop-link="sideC_build" href="#courtside">Get Pack</a>
+            </div>
+          </article>
+          <article class="card">
+            <div>
+              <div class="rack-cat">Widgets · Live Ticker</div>
+              <h3>Court Cam / Live Ticker Pack</h3>
+              <p>Bottom-third stat crawlers, streak counters, and tip-off alerts built for live 2K sessions.</p>
+            </div>
+            <div class="card-footer">
+              <span class="slot-badge">sideC_ticker</span>
+              <a class="btn btn-ghost" data-whop-link="sideC_ticker" href="#courtside">Get Pack</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="block" id="courtside">
+        <div class="card">
+          <div>
+            <div class="eyebrow">Exclusive 2K Group · No Age Prompt</div>
+            <h2>Courtside Gamer Tag Access</h2>
+            <p>Drop your email, phone number, and gamer tag to hold a spot in the private 2K run &amp; restock alert list.</p>
+          </div>
+          <form id="courtsideForm">
+            <div class="capture-grid">
+              <div class="field">
+                <label for="csEmail">Email</label>
+                <input id="csEmail" type="email" required placeholder="you@example.com" />
+              </div>
+              <div class="field">
+                <label for="csPhone">Phone Number</label>
+                <input id="csPhone" type="tel" required placeholder="(555) 234-5678" />
+              </div>
+              <div class="field">
+                <label for="csTag">Gamer Tag</label>
+                <input id="csTag" type="text" required placeholder="Section3Guard" />
+              </div>
+            </div>
+            <div style="margin-top: 14px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
+              <button class="btn btn-accent" type="submit">Lock Courtside Tag</button>
+              <span class="status-msg" id="csStatus" role="status"></span>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>SECTION 3 · Drop 03 (Static Storefront)</span>
+      <span>Curated by: Dreams Work Solutions</span>
+    </footer>
+  </div>
+
+  <!-- Whop Link Stager Drawer -->
+  <div class="drawer-backdrop" id="stagerDrawer" aria-hidden="true">
+    <aside class="drawer" role="dialog" aria-label="Whop Link Stager">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <div>
+          <div class="eyebrow" style="margin:0;">LocalStorage Config</div>
+          <h3 style="margin:2px 0 0; font-family:'Cormorant Garamond',serif; font-size:1.6rem;">Whop Link Stager</h3>
+        </div>
+        <button class="btn btn-ghost" id="closeStagerBtn" type="button">Close</button>
+      </div>
+      <div id="slotRows"></div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button class="btn btn-accent" id="saveSlotsBtn" type="button">Save to localStorage</button>
+        <button class="btn btn-ghost" id="exportSlotsBtn" type="button">Export JSON + JS</button>
+      </div>
+      <textarea class="export-box" id="exportBox" readonly placeholder="Click Export JSON + JS to copy baked config..."></textarea>
+    </aside>
+  </div>
+
+  <script>
+    const RACK_ITEMS = [
+      { cat: "Shorts", title: "Court Mesh Short", meta: "Alabaster / Amethyst Trim · Drop 03" },
+      { cat: "Shirts", title: "Boxy Studio Tee", meta: "280 GSM Combed Cotton · Side A" },
+      { cat: "Pants", title: "Pleated Track Trouser", meta: "Relaxed Taper · Side A" },
+      { cat: "Swimsuits", title: "Lido Swim Trunk", meta: "Quick-Dry Fog · Side B" },
+      { cat: "Hoodies", title: "Washed Fleece Hoodie", meta: "Muted Lavender · Restock" },
+      { cat: "Shorts", title: "Tunnel Cargo Short", meta: "Ripstop Slate · Drop 03" },
+      { cat: "Swimsuits", title: "Cabana Boardshort", meta: "UV Finish · Side B" },
+      { cat: "Shirts", title: "Mesh Jersey Tank", meta: "Open Knit · Side A" }
+    ];
+
+    const WHOP_SLOTS = [
+      { key: "sideA_apparel", label: "Side A — Apparel Waitlist" },
+      { key: "sideB_swim", label: "Side B — Summer / Swim Waitlist" },
+      { key: "sideC_hud", label: "Side C — Rec HUD Overlay Pack" },
+      { key: "sideC_stingers", label: "Side C — Tunnel Walkout Stingers" },
+      { key: "sideC_build", label: "Side C — MyCareer Build Sheet" },
+      { key: "sideC_ticker", label: "Side C — Court Cam / Live Ticker Pack" }
+    ];
+
+    const STORAGE_KEY = "section3_whop_links_v1";
+    const COURTSIDE_KEY = "section3_courtside_v1";
+
+    function loadLinks() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {};
+      } catch {
+        return {};
+      }
+    }
+
+    function applyLinksToPage() {
+      const links = loadLinks();
+      document.querySelectorAll("[data-whop-link]").forEach((el) => {
+        const key = el.getAttribute("data-whop-link");
+        const url = (links[key] || "").trim();
+        if (url) {
+          el.href = url;
+          el.target = "_blank";
+          el.rel = "noopener noreferrer";
+        } else {
+          el.href = "#courtside";
+          el.removeAttribute("target");
+        }
+      });
+    }
+
+    // Rack rendering
+    let currentFilter = "all";
+    const rackTrack = document.getElementById("rackTrack");
+
+    function renderRack() {
+      const list = currentFilter === "all"
+        ? RACK_ITEMS
+        : RACK_ITEMS.filter((i) => i.cat === currentFilter);
+      const doubled = [...list, ...list];
+      rackTrack.innerHTML = doubled.map((item) => `
+        <div class="rack-item">
+          <div>
+            <div class="rack-cat">${item.cat}</div>
+            <h3 class="rack-title">${item.title}</h3>
+          </div>
+          <div class="rack-meta">${item.meta}</div>
+        </div>
+      `).join("");
+    }
+
+    document.querySelectorAll("[data-filter]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-filter]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentFilter = btn.dataset.filter;
+        renderRack();
+      });
+    });
+
+    document.querySelectorAll("[data-motion]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-motion]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const mode = btn.dataset.motion;
+        rackTrack.classList.remove("paused");
+        if (mode === "calm") rackTrack.style.setProperty("--rack-duration", "62s");
+        if (mode === "live") rackTrack.style.setProperty("--rack-duration", "32s");
+        if (mode === "hold") rackTrack.classList.add("paused");
+      });
+    });
+
+    // Countdown to late-summer 2027 guesstimate (Aug 20, 2027)
+    const targetDate = new Date("2027-08-20T18:00:00Z").getTime();
+    function updateCountdown() {
+      const diff = Math.max(0, targetDate - Date.now());
+      document.getElementById("cdDays").textContent = String(Math.floor(diff / 86400000)).padStart(2, "0");
+      document.getElementById("cdHours").textContent = String(Math.floor((diff % 86400000) / 3600000)).padStart(2, "0");
+      document.getElementById("cdMins").textContent = String(Math.floor((diff % 3600000) / 60000)).padStart(2, "0");
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 60000);
+
+    // Drawer logic
+    const drawer = document.getElementById("stagerDrawer");
+    const slotRows = document.getElementById("slotRows");
+
+    function renderDrawer() {
+      const links = loadLinks();
+      slotRows.innerHTML = WHOP_SLOTS.map((slot) => {
+        const val = links[slot.key] || "";
+        const isLive = Boolean(val.trim());
+        return `
+          <div class="slot-row">
+            <div class="slot-top">
+              <span>${slot.label}</span>
+              <span class="${isLive ? "badge-live" : "badge-staged"}">${isLive ? "Live URL" : "Staged"}</span>
+            </div>
+            <input
+              type="url"
+              data-slot-input="${slot.key}"
+              value="${val.replace(/"/g, "&quot;")}"
+              placeholder="https://whop.com/checkout/..."
+              style="padding:9px 11px; border-radius:10px; border:1px solid var(--hairline); font-family:inherit; font-size:0.84rem;"
+            />
+          </div>
+        `;
+      }).join("");
+    }
+
+    document.getElementById("openStagerBtn").addEventListener("click", () => {
+      renderDrawer();
+      drawer.classList.add("open");
+      drawer.setAttribute("aria-hidden", "false");
+    });
+
+    document.getElementById("closeStagerBtn").addEventListener("click", () => {
+      drawer.classList.remove("open");
+      drawer.setAttribute("aria-hidden", "true");
+    });
+
+    drawer.addEventListener("click", (e) => {
+      if (e.target === drawer) {
+        drawer.classList.remove("open");
+        drawer.setAttribute("aria-hidden", "true");
+      }
+    });
+
+    document.getElementById("saveSlotsBtn").addEventListener("click", () => {
+      const next = {};
+      document.querySelectorAll("[data-slot-input]").forEach((input) => {
+        next[input.dataset.slotInput] = input.value.trim();
+      });
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+      applyLinksToPage();
+      renderDrawer();
+    });
+
+    document.getElementById("exportSlotsBtn").addEventListener("click", () => {
+      const links = loadLinks();
+      const snippet =
+        "const SECTION3_WHOP_LINKS = " + JSON.stringify(links, null, 2) + ";
+" +
+        "localStorage.setItem('section3_whop_links_v1', JSON.stringify(SECTION3_WHOP_LINKS));";
+      document.getElementById("exportBox").value = snippet;
+    });
+
+    // Courtside form
+    document.getElementById("courtsideForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const entry = {
+        email: document.getElementById("csEmail").value.trim(),
+        phone: document.getElementById("csPhone").value.trim(),
+        gamerTag: document.getElementById("csTag").value.trim(),
+        savedAt: new Date().toISOString()
+      };
+      const existing = JSON.parse(localStorage.getItem(COURTSIDE_KEY) || "[]");
+      existing.push(entry);
+      localStorage.setItem(COURTSIDE_KEY, JSON.stringify(existing));
+      document.getElementById("csStatus").textContent = `Saved ${entry.gamerTag} locally for Courtside 2K alerts.`;
+      e.target.reset();
+    });
+
+    renderRack();
+    applyLinksToPage();
+  </script>
+</body>
+</html>
