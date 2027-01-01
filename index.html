@@ -1,893 +1,2698 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SECTION 3 — Drop 03 | Editorial Storefront</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #f3f0f6;
-      --surface: rgba(255, 253, 255, 0.72);
-      --surface-strong: rgba(255, 253, 255, 0.88);
-      --ink: #2b2733;
-      --muted: #6c657a;
-      --hairline: rgba(91, 79, 114, 0.16);
-      --accent: #7e6b9c;
-      --accent-soft: rgba(126, 107, 156, 0.14);
-      --accent-glow: rgba(154, 134, 186, 0.26);
-      --radius-lg: 24px;
-      --radius-md: 16px;
-      --radius-pill: 999px;
-      --shadow: 0 18px 46px rgba(56, 46, 74, 0.08);
+<html lang="en"><head><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
     }
 
-    * { box-sizing: border-box; }
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3.5-flash-lite","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025","gemini-3-flash-preview","gemini-3.8-flash"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SECTION 3 — Drop 03 | Vice Crimson × 2K Storefront</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Cormorant+Garamond:ital,wght@0,600;1,500&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style id="section3CoreStyles">
+    :root {
+      --bg-void: #090205;
+      --bg-crimson: #2a060e;
+      --glass: rgba(19, 6, 11, 0.72);
+      --glass-strong: rgba(31, 9, 17, 0.9);
+      --ink: #faf2f5;
+      --muted: #d4bec6;
+      --line: rgba(255, 132, 162, 0.24);
+      --rose: #ff2e63;
+      --cyan: #5ce1e6;
+      --gold: #ffd166;
+    }
+
     html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
       min-height: 100vh;
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg-void);
       color: var(--ink);
-      background:
-        radial-gradient(circle at 14% 12%, rgba(190, 174, 219, 0.36), transparent 44%),
-        radial-gradient(circle at 86% 18%, rgba(235, 224, 214, 0.55), transparent 48%),
-        radial-gradient(circle at 50% 92%, rgba(169, 152, 198, 0.24), transparent 55%),
-        var(--bg);
+      font-family: "Instrument Sans", system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
 
-    .wrap {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 28px 22px 72px;
-    }
+    .font-cover { font-family: "Anton", Impact, sans-serif; letter-spacing: 0.04em; text-transform: uppercase; }
+    .font-editorial { font-family: "Cormorant Garamond", Georgia, serif; }
+    .font-mono-tech { font-family: "JetBrains Mono", monospace; }
 
-    /* Top Nav */
-    header.topbar {
-      position: sticky;
-      top: 14px;
-      z-index: 30;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      padding: 12px 18px;
-      border-radius: var(--radius-pill);
-      background: var(--surface);
-      backdrop-filter: blur(18px);
-      border: 1px solid var(--hairline);
-      box-shadow: 0 10px 30px rgba(43, 39, 51, 0.06);
-    }
-
-    .brand {
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--ink);
-    }
-
-    .brand-mark {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.45rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-    }
-
-    .brand-tag {
-      font-size: 0.72rem;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-
-    nav.nav-links {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-
-    nav.nav-links a,
-    .btn {
-      font-size: 0.8rem;
-      letter-spacing: 0.06em;
-      text-decoration: none;
-      color: var(--ink);
-      padding: 8px 14px;
-      border-radius: var(--radius-pill);
-      border: 1px solid transparent;
-      background: transparent;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      font-family: inherit;
-    }
-
-    nav.nav-links a:hover,
-    .btn-ghost:hover {
-      background: var(--accent-soft);
-      border-color: var(--hairline);
-    }
-
-    .btn-accent {
-      background: var(--accent);
-      color: #fff;
-      border-color: transparent;
-      font-weight: 500;
-    }
-
-    .btn-accent:hover {
-      filter: brightness(1.06);
-    }
-
-    /* Hero */
-    .hero {
-      margin-top: 26px;
-      padding: 36px 32px;
-      border-radius: var(--radius-lg);
-      background: var(--surface);
-      backdrop-filter: blur(18px);
-      border: 1px solid var(--hairline);
-      box-shadow: var(--shadow);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero::after {
-      content: "";
-      position: absolute;
-      inset: auto -10% -45% -10%;
-      height: 260px;
-      background: radial-gradient(ellipse at center, var(--accent-glow), transparent 70%);
+    /* Full-bleed interactive 2K hardwood & Vice horizon canvas */
+    #courtCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
       pointer-events: none;
     }
 
-    .hero-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 20px;
-      position: relative;
+    /* Subtle editorial scanlines & cover vignette */
+    .cover-fx {
+      position: fixed;
+      inset: 0;
       z-index: 1;
+      pointer-events: none;
+      background:
+        repeating-linear-gradient(
+          0deg,
+          rgba(255, 255, 255, 0.018) 0px,
+          rgba(255, 255, 255, 0.018) 1px,
+          transparent 1px,
+          transparent 3px
+        ),
+        radial-gradient(circle at 50% 38%, transparent 42%, rgba(5, 1, 3, 0.78) 100%);
     }
 
-    .eyebrow {
-      font-size: 0.72rem;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--accent);
-      font-weight: 600;
-      margin-bottom: 8px;
+    .glass-panel {
+      background: var(--glass);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--line);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.52);
     }
 
-    h1 {
-      margin: 0;
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(2.4rem, 5vw, 3.8rem);
-      font-weight: 500;
-      line-height: 1.02;
-      letter-spacing: 0.02em;
+    .glass-card {
+      background: var(--glass-strong);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--line);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
     }
 
-    .hero-sub {
-      margin: 12px 0 0;
-      max-width: 58ch;
-      color: var(--muted);
-      font-size: 0.96rem;
-      line-height: 1.6;
+    .glass-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(92, 225, 230, 0.55);
+      box-shadow: 0 18px 42px rgba(255, 46, 99, 0.16);
     }
 
-    .countdown {
-      display: flex;
-      gap: 10px;
-      align-items: center;
+    .btn-press {
+      transition: transform 0.16s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+    .btn-press:active { transform: scale(0.97); }
+
+    /* Cover-art poster tilt & laser border accent */
+    .poster-frame {
+      transform-style: preserve-3d;
+      transition: transform 0.18s ease-out, box-shadow 0.25s ease;
+    }
+    .poster-frame:hover {
+      box-shadow: 0 28px 70px rgba(255, 46, 99, 0.28), 0 0 0 1px rgba(92, 225, 230, 0.35);
     }
 
-    .cd-box {
-      min-width: 68px;
-      padding: 10px 12px;
-      border-radius: var(--radius-md);
-      background: var(--surface-strong);
-      border: 1px solid var(--hairline);
-      text-align: center;
-    }
-
-    .cd-num {
-      display: block;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.55rem;
-      font-weight: 600;
-      line-height: 1.1;
-    }
-
-    .cd-lbl {
-      font-size: 0.65rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-
-    /* Rack Controls */
-    .rack-bar {
-      margin-top: 28px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      position: relative;
-      z-index: 1;
-    }
-
-    .filter-pills,
-    .motion-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-
-    .pill {
-      padding: 7px 13px;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--hairline);
-      background: rgba(255, 255, 255, 0.55);
-      color: var(--muted);
-      font-size: 0.78rem;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .pill.active,
-    .pill:hover {
-      background: var(--accent-soft);
-      color: var(--ink);
-      border-color: rgba(126, 107, 156, 0.4);
-    }
-
-    /* Sliding Garment Rack */
+    /* Clean single-line horizontal garment rack */
     .rack-viewport {
-      margin-top: 16px;
       overflow: hidden;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--hairline);
-      background: rgba(255, 255, 255, 0.44);
+      border-radius: 18px;
+      border: 1px solid var(--line);
+      background: rgba(9, 2, 5, 0.58);
       mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
       -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
-      position: relative;
-      z-index: 1;
     }
 
     .rack-track {
       display: flex;
-      gap: 14px;
-      padding: 16px;
+      gap: 12px;
+      padding: 14px;
       width: max-content;
-      animation: rackScroll var(--rack-duration, 34s) linear infinite;
+      animation: singleLineGlide var(--rack-speed, 36s) linear infinite;
+      will-change: transform;
     }
 
-    .rack-track.paused { animation-play-state: paused; }
-
-    @keyframes rackScroll {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-50%); }
+    .rack-track.paused {
+      animation-play-state: paused;
     }
 
-    .rack-item {
-      width: 220px;
-      flex: 0 0 auto;
-      padding: 16px;
-      border-radius: var(--radius-md);
-      background: var(--surface-strong);
-      border: 1px solid var(--hairline);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 10px;
+    @keyframes singleLineGlide {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
     }
 
-    .rack-cat {
-      font-size: 0.68rem;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--accent);
-    }
-
-    .rack-title {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.35rem;
-      font-weight: 600;
-      margin: 0;
-    }
-
-    .rack-meta {
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-
-    /* Sections */
-    section.block {
-      margin-top: 38px;
-    }
-
-    .section-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-
-    .section-head h2 {
-      margin: 0;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 2rem;
-      font-weight: 500;
-    }
-
-    .section-head p {
-      margin: 0;
-      font-size: 0.86rem;
-      color: var(--muted);
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-      gap: 18px;
-    }
-
-    .grid-4 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
-      gap: 16px;
-    }
-
-    .card {
-      padding: 22px;
-      border-radius: var(--radius-lg);
-      background: var(--surface);
-      backdrop-filter: blur(14px);
-      border: 1px solid var(--hairline);
-      box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
-    }
-
-    .card h3 {
-      margin: 4px 0 6px;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.5rem;
-      font-weight: 600;
-    }
-
-    .card p {
-      margin: 0;
-      font-size: 0.88rem;
-      line-height: 1.55;
-      color: var(--muted);
-    }
-
-    .card-footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding-top: 8px;
-      border-top: 1px solid var(--hairline);
-    }
-
-    .slot-badge {
-      font-size: 0.72rem;
-      color: var(--accent);
-      font-weight: 500;
-    }
-
-    /* Courtside Capture */
-    .capture-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 12px;
-      margin-top: 14px;
-    }
-
-    .field {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .field label {
-      font-size: 0.74rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-
-    .field input {
-      padding: 12px 14px;
-      border-radius: 12px;
-      border: 1px solid var(--hairline);
-      background: var(--surface-strong);
-      color: var(--ink);
-      font-family: inherit;
-      font-size: 0.9rem;
-    }
-
-    .status-msg {
-      font-size: 0.84rem;
-      color: var(--accent);
-      min-height: 1.2em;
-    }
-
-    /* Drawer */
-    .drawer-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(34, 29, 44, 0.34);
-      backdrop-filter: blur(6px);
-      display: none;
-      justify-content: flex-end;
-      z-index: 60;
-    }
-
-    .drawer-backdrop.open { display: flex; }
-
-    .drawer {
-      width: min(520px, 100vw);
-      height: 100%;
-      background: #f8f6fb;
-      border-left: 1px solid var(--hairline);
-      padding: 24px;
-      overflow-y: auto;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .slot-row {
-      padding: 12px;
-      border-radius: 14px;
-      background: #fff;
-      border: 1px solid var(--hairline);
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .slot-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.82rem;
-      font-weight: 600;
-    }
-
-    .badge-live {
-      font-size: 0.68rem;
-      padding: 2px 8px;
-      border-radius: var(--radius-pill);
-      background: rgba(78, 145, 112, 0.14);
-      color: #2f6d4f;
-    }
-
-    .badge-staged {
-      font-size: 0.68rem;
-      padding: 2px 8px;
-      border-radius: var(--radius-pill);
-      background: var(--accent-soft);
-      color: var(--accent);
-    }
-
-    textarea.export-box {
-      width: 100%;
-      min-height: 140px;
-      border-radius: 12px;
-      border: 1px solid var(--hairline);
-      padding: 12px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.76rem;
-      background: #fff;
-      color: var(--ink);
-    }
-
-    footer {
-      margin-top: 48px;
-      padding: 22px 4px 8px;
-      border-top: 1px solid var(--hairline);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
-      font-size: 0.84rem;
-      color: var(--muted);
+    @media (prefers-reduced-motion: reduce) {
+      .rack-track { animation: none; }
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="topbar">
-      <a class="brand" href="#top">
-        <span class="brand-mark">SECTION 3</span>
-        <span class="brand-tag">Drop 03</span>
+  <!-- Full-bleed Vice Crimson × 2K Hardwood Perspective Canvas -->
+  <canvas id="courtCanvas" aria-hidden="true" width="2456" height="1166"></canvas>
+  <div class="cover-fx" aria-hidden="true"></div>
+
+  <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-5 sm:py-7 space-y-10">
+    <!-- Top Bar -->
+    <header class="glass-panel rounded-full px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3 sticky top-3 z-30">
+      <a href="#top" class="flex items-baseline gap-2.5 text-white no-underline">
+        <span class="font-cover text-xl sm:text-2xl tracking-wider">SECTION 3</span>
+        <span class="font-mono-tech text-[11px] uppercase tracking-widest text-[var(--cyan)]">Drop 03</span>
       </a>
-      <nav class="nav-links">
-        <a href="#rack">Rack</a>
-        <a href="#sides">Sides A &amp; B</a>
-        <a href="#gaming">Side C · 2K</a>
-        <a href="#courtside">Courtside</a>
-        <button class="btn btn-accent" id="openStagerBtn" type="button">Whop Link Stager</button>
+      <nav class="flex flex-wrap items-center gap-2 sm:gap-3 text-xs">
+        <a href="#singleLineRack" class="px-3 py-1.5 rounded-full text-[var(--muted)] hover:text-white hover:bg-white/10">Rack</a>
+        <a href="#storeSides" class="px-3 py-1.5 rounded-full text-[var(--muted)] hover:text-white hover:bg-white/10">Sides A &amp; B</a>
+        <a href="#sideCGrid" class="px-3 py-1.5 rounded-full text-[var(--cyan)] hover:bg-white/10">Side C · 2K</a>
+        <a href="#membership" class="px-3 py-1.5 rounded-full text-[var(--gold)] hover:bg-white/10">Membership</a>
+        <a href="#courtside" class="px-3 py-1.5 rounded-full text-[var(--muted)] hover:text-white hover:bg-white/10">Courtside</a>
+        <button id="pulseAudioBtn" type="button" class="btn-press font-mono-tech text-xs px-3.5 py-2 rounded-full border border-[var(--cyan)]/60 text-[var(--cyan)] hover:bg-[var(--cyan)]/10 cursor-pointer">♪ Night Ride: OFF</button>
+        <button id="openStagerBtn" type="button" class="btn-press font-mono-tech text-xs px-4 py-2 rounded-full bg-[#ff2e63] text-white font-semibold hover:bg-[#ff4b79] cursor-pointer">
+          Whop Link Stager
+        </button>
+        <button id="topDownloadHtmlBtn" type="button" class="btn-press font-mono-tech text-xs px-3.5 py-2 rounded-full border border-white/30 bg-white/10 text-white font-semibold hover:bg-white/20 cursor-pointer" title="Download ready-to-upload index.html">
+          ⬇ index.html
+        </button>
       </nav>
     </header>
 
-    <main id="top">
-      <section class="hero">
-        <div class="hero-top">
-          <div>
-            <div class="eyebrow">Late Summer 2027 Guesstimate · Editorial Release</div>
-            <h1>Apparel, Swim &amp; 2K Stream Architecture.</h1>
-            <p class="hero-sub">
-              Soft-faded streetwear silhouettes paired with four stream-niched 2K digital packs.
-              Stage Whop checkout URLs locally in your browser, export when ready, and hold restock slots cleanly.
+    <main id="top" class="space-y-8">
+      <!-- Hero + Cover Frame + Single-Line Rack -->
+      <section id="singleLineRack" class="glass-panel rounded-3xl p-5 sm:p-8 space-y-6 relative overflow-hidden">
+        <div class="pointer-events-none absolute -top-24 -left-16 w-72 h-96 rotate-12 opacity-35" style="background: linear-gradient(180deg, rgba(255, 46, 99, 0.45), transparent 78%);"></div>
+        <div class="pointer-events-none absolute -top-20 -right-16 w-72 h-96 -rotate-12 opacity-30" style="background: linear-gradient(180deg, rgba(92, 225, 230, 0.4), transparent 78%);"></div>
+
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7 space-y-3">
+            <div class="font-mono-tech text-xs uppercase tracking-[0.2em] text-[#ff7597]">
+              Vice Dusk · 2K Hardwood Backdrop · Drop 03
+            </div>
+            <h1 class="font-cover text-4xl sm:text-6xl text-white leading-[0.98]">
+              Single-Line Rack. 2K Broadcast Edge.
+            </h1>
+            <p class="text-sm sm:text-base text-[var(--muted)] max-w-2xl leading-relaxed">
+              Filter the active garment line, fire up the Miami Night Ride synth soundtrack, unlock VIP drop membership, or tap into our 5-offer 2K broadcast &amp; Done-For-You launch suite.
+            </p>
+
+            <!-- Drop 03 Guesstimate Countdown (June 19, 2027) -->
+            <div class="pt-2 flex flex-wrap items-center gap-3">
+              <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full border border-[var(--line)] bg-black/50 font-mono-tech text-[11px]">
+                <span class="w-2 h-2 rounded-full bg-[var(--cyan)] animate-pulse"></span>
+                <span class="text-[var(--muted)]">EST. GUESSTIMATE:</span>
+                <strong class="text-white tracking-wider">JUNE 19</strong>
+              </div>
+              <div class="flex items-center gap-2 font-mono-tech" aria-label="Countdown to June 19 drop guesstimate">
+                <div class="rounded-xl border border-[var(--line)] bg-black/55 px-3 py-1.5 text-center min-w-[58px]">
+                  <span id="cdDays" class="block font-cover text-xl sm:text-2xl text-white leading-none">168</span>
+                  <span class="text-[9px] uppercase tracking-widest text-[var(--muted)]">Days</span>
+                </div>
+                <div class="rounded-xl border border-[var(--line)] bg-black/55 px-3 py-1.5 text-center min-w-[52px]">
+                  <span id="cdHours" class="block font-cover text-xl sm:text-2xl text-white leading-none">17</span>
+                  <span class="text-[9px] uppercase tracking-widest text-[var(--muted)]">Hrs</span>
+                </div>
+                <div class="rounded-xl border border-[var(--line)] bg-black/55 px-3 py-1.5 text-center min-w-[52px]">
+                  <span id="cdMins" class="block font-cover text-xl sm:text-2xl text-white leading-none">03</span>
+                  <span class="text-[9px] uppercase tracking-widest text-[var(--muted)]">Min</span>
+                </div>
+                <div class="rounded-xl border border-[var(--line)] bg-black/55 px-3 py-1.5 text-center min-w-[52px]">
+                  <span id="cdSecs" class="block font-cover text-xl sm:text-2xl text-[var(--cyan)] leading-none">01</span>
+                  <span class="text-[9px] uppercase tracking-widest text-[var(--muted)]">Sec</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="posterFrame" class="poster-frame lg:col-span-5 rounded-2xl border border-[var(--line)] bg-black/55 p-4 space-y-3" style="transform: perspective(700px) rotateY(0deg) rotateX(0deg);">
+            <div class="flex items-center justify-between font-mono-tech text-[10px] uppercase tracking-widest text-[var(--muted)]">
+              <span id="activeWashName" class="text-white">Crimson Vice</span>
+              <span id="activeSlotTag" class="text-[var(--cyan)]">sideA_apparel</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Storefront colorway swatches">
+              <button type="button" data-swatch="crimson" class="swatch-btn btn-press w-8 h-8 rounded-full border-2 border-white cursor-pointer" style="background:#ff2e63;" title="Crimson Vice"></button>
+              <button type="button" data-swatch="cyan" class="swatch-btn btn-press w-8 h-8 rounded-full border border-white/30 cursor-pointer" style="background:#5ce1e6;" title="Sunset Cyan"></button>
+              <button type="button" data-swatch="gold" class="swatch-btn btn-press w-8 h-8 rounded-full border border-white/30 cursor-pointer" style="background:#ffd166;" title="Court Gold"></button>
+              <button type="button" data-swatch="violet" class="swatch-btn btn-press w-8 h-8 rounded-full border border-white/30 cursor-pointer" style="background:#b565ff;" title="Neon Violet"></button>
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-white/10 font-mono-tech text-[11px]">
+              <span id="activeRackSummary" class="text-[var(--muted)]">All Pieces · Live Glide</span>
+              <a id="heroWhopCta" data-whop-link="sideA_apparel" href="https://whop.com/section3clothing/section-3-side-a-streetwear-drop-03-wait-list/" class="btn-press px-3.5 py-1.5 rounded-full bg-[#ff2e63] text-white font-semibold" target="_blank" rel="noopener noreferrer">
+                Open Whop
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category Filters + Motion Controls -->
+        <div class="relative z-10 flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap gap-1.5" role="group" aria-label="Filter single-line rack">
+            <button type="button" data-rack-filter="all" class="rack-filter btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full bg-[#ff2e63] text-white cursor-pointer">All</button>
+            <button type="button" data-rack-filter="Shorts" class="rack-filter btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer">Shorts</button>
+            <button type="button" data-rack-filter="Shirts" class="rack-filter btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer">Shirts</button>
+            <button type="button" data-rack-filter="Pants" class="rack-filter btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer">Pants</button>
+            <button type="button" data-rack-filter="Swimsuits" class="rack-filter btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer">Swimsuits</button>
+            <button type="button" data-rack-filter="Hoodies" class="rack-filter btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer">Hoodies</button>
+          </div>
+          <div class="flex items-center gap-1.5" role="group" aria-label="Rack motion speed">
+            <button type="button" data-motion="calm" class="motion-btn btn-press font-mono-tech text-xs px-3 py-1.5 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer">Calm</button>
+            <button type="button" data-motion="live" class="motion-btn btn-press font-mono-tech text-xs px-3 py-1.5 rounded-full bg-[var(--cyan)]/20 text-[var(--cyan)] border border-[var(--cyan)]/60 cursor-pointer">Live</button>
+            <button type="button" data-motion="hold" class="motion-btn btn-press font-mono-tech text-xs px-3 py-1.5 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer">Hold</button>
+          </div>
+        </div>
+
+        <!-- Single-Line Horizontal Garment Rack -->
+        <div class="relative z-10 rack-viewport">
+          <div id="singleRackTrack" class="rack-track"></div>
+        </div>
+      </section>
+
+      <!-- Secondary Streaming Deck Switcher Bar -->
+      <section class="glass-panel rounded-2xl px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5 font-mono-tech text-xs uppercase tracking-wider text-[var(--cyan)]">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#ff2e63] shadow-[0_0_12px_#ff2e63]"></span>
+          <span>Streaming Deck Switcher</span>
+        </div>
+        <div class="flex flex-wrap gap-1.5" role="tablist" aria-label="Switch active 2K pack">
+          <button type="button" data-stream-pack="sideC_hud" class="stream-pill btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full bg-[var(--cyan)]/20 text-[var(--cyan)] border border-[var(--cyan)]/60 cursor-pointer">Rec HUD</button>
+          <button type="button" data-stream-pack="sideC_stingers" class="stream-pill btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer">Walkout Stingers</button>
+          <button type="button" data-stream-pack="sideC_build" class="stream-pill btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer">Build Sheet</button>
+          <button type="button" data-stream-pack="sideC_ticker" class="stream-pill btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer">Live Ticker</button>
+          <button type="button" data-stream-pack="sideC_dfy" class="stream-pill btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full border border-[var(--gold)]/50 text-[var(--gold)] hover:bg-[var(--gold)]/10 cursor-pointer">★ DFY Launch</button>
+        </div>
+        <div class="flex items-center gap-3">
+          <span id="streamDeckSlot" class="font-mono-tech text-xs text-[var(--muted)]">sideC_hud</span>
+          <a id="streamDeckLaunch" data-whop-link="sideC_hud" href="https://whop.com/section3clothing/section-3-2k-rec-hud-overlay-pack" class="btn-press font-mono-tech text-xs px-4 py-2 rounded-full bg-[var(--cyan)] text-[#071216] font-semibold hover:opacity-90" target="_blank" rel="noopener noreferrer">
+            Launch Offer →
+          </a>
+        </div>
+      </section>
+
+      <!-- Storefront Sides A, B & C -->
+      <section id="storeSides" class="space-y-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Side A: Core Streetwear Apparel -->
+          <div class="lg:col-span-7 glass-panel rounded-3xl p-5 sm:p-7 space-y-5">
+            <div class="flex flex-wrap items-end justify-between gap-3">
+              <div>
+                <p class="font-mono-tech text-xs uppercase tracking-[0.2em] text-[#ff7597]">Side A · Core Streetwear</p>
+                <h2 class="font-cover text-2xl sm:text-3xl text-white mt-0.5">Tunnel &amp; Hardwood Capsule</h2>
+              </div>
+              <a data-whop-link="sideA_apparel" href="https://whop.com/section3clothing/section-3-side-a-streetwear-drop-03-wait-list/" class="btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full border border-[var(--line)] text-white hover:bg-white/10" target="_blank" rel="noopener noreferrer">
+                Side A Waitlist →
+              </a>
+            </div>
+            <div class="flex flex-wrap gap-1.5" role="group" aria-label="Filter Side A apparel">
+              <button type="button" data-apparel-filter="all" class="apparel-filter btn-press font-mono-tech text-[11px] px-3 py-1 rounded-full bg-[#ff2e63] text-white cursor-pointer">All</button>
+              <button type="button" data-apparel-filter="Shorts" class="apparel-filter btn-press font-mono-tech text-[11px] px-3 py-1 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer">Shorts</button>
+              <button type="button" data-apparel-filter="Shirts" class="apparel-filter btn-press font-mono-tech text-[11px] px-3 py-1 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer">Shirts</button>
+              <button type="button" data-apparel-filter="Pants" class="apparel-filter btn-press font-mono-tech text-[11px] px-3 py-1 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer">Pants</button>
+              <button type="button" data-apparel-filter="Hoodies" class="apparel-filter btn-press font-mono-tech text-[11px] px-3 py-1 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer">Hoodies</button>
+            </div>
+            <div id="sideAGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5"></div>
+          </div>
+
+          <!-- Side B: Swim & Resort -->
+          <div class="lg:col-span-5 glass-panel rounded-3xl p-5 sm:p-7 space-y-5 flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="flex flex-wrap items-end justify-between gap-3">
+                <div>
+                  <p class="font-mono-tech text-xs uppercase tracking-[0.2em] text-[var(--cyan)]">Side B · Swim &amp; Resort</p>
+                  <h2 class="font-cover text-2xl sm:text-3xl text-white mt-0.5">Vice Poolside Vault</h2>
+                </div>
+                <a data-whop-link="sideB_swim" href="https://whop.com/section3clothing/section-3-side-b-swim-resort-wait-list" class="btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full border border-[var(--cyan)]/50 text-[var(--cyan)] hover:bg-[var(--cyan)]/10" target="_blank" rel="noopener noreferrer">
+                  Side B Waitlist →
+                </a>
+              </div>
+              <div id="sideBGrid" class="space-y-3"></div>
+            </div>
+            <p class="font-mono-tech text-[11px] text-[var(--muted)] pt-2 border-t border-white/10">
+              Slot: <span class="text-[var(--cyan)]">sideB_swim</span> · Late-Summer Resort Allocation
             </p>
           </div>
-          <div class="countdown" aria-label="Drop 03 countdown">
-            <div class="cd-box"><span class="cd-num" id="cdDays">--</span><span class="cd-lbl">Days</span></div>
-            <div class="cd-box"><span class="cd-num" id="cdHours">--</span><span class="cd-lbl">Hrs</span></div>
-            <div class="cd-box"><span class="cd-num" id="cdMins">--</span><span class="cd-lbl">Min</span></div>
-          </div>
         </div>
 
-        <div class="rack-bar" id="rack">
-          <div class="filter-pills" role="group" aria-label="Filter garment rack">
-            <button class="pill active" data-filter="all" type="button">All</button>
-            <button class="pill" data-filter="Shorts" type="button">Shorts</button>
-            <button class="pill" data-filter="Shirts" type="button">Shirts</button>
-            <button class="pill" data-filter="Pants" type="button">Pants</button>
-            <button class="pill" data-filter="Swimsuits" type="button">Swimsuits</button>
-            <button class="pill" data-filter="Hoodies" type="button">Hoodies</button>
+        <!-- Side C: 2K Streaming Digital Lineup (5 Total Offers incl. Flagship DFY System) -->
+        <div class="glass-panel rounded-3xl p-5 sm:p-8 space-y-5">
+          <div class="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p class="font-mono-tech text-xs uppercase tracking-[0.2em] text-[var(--cyan)]">Side C · 2K Digital &amp; Creator Architecture</p>
+              <h2 class="font-cover text-3xl sm:text-4xl text-white mt-0.5">5-Offer Broadcast &amp; DFY Suite</h2>
+            </div>
+            <span class="font-mono-tech text-xs text-[var(--muted)]">4 Instant Stream Packs + Flagship Done-For-You Build</span>
           </div>
-          <div class="motion-pills" role="group" aria-label="Rack motion controls">
-            <button class="pill" data-motion="calm" type="button">Calm</button>
-            <button class="pill active" data-motion="live" type="button">Live</button>
-            <button class="pill" data-motion="hold" type="button">Hold</button>
-          </div>
-        </div>
-
-        <div class="rack-viewport">
-          <div class="rack-track" id="rackTrack"></div>
+          <div id="sideCGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
         </div>
       </section>
 
-      <section class="block" id="sides">
-        <div class="section-head">
-          <h2>Sides A &amp; B · Apparel &amp; Summer/Swim</h2>
-          <p>Waitlist-ready slots until late-summer 2027 restock.</p>
-        </div>
-        <div class="grid-2">
-          <article class="card">
-            <div>
-              <div class="rack-cat">Side A · Core Streetwear</div>
-              <h3>Heavyweight Shorts, Shirts &amp; Pants</h3>
-              <p>Relaxed draping, muted amethyst wash, and tonal embroidery built for daily rotation and tunnel walkouts.</p>
+      <!-- Exclusive Drops & VIP Membership Pass (Whop-Ready Slot: vip_membership) -->
+      <section id="membership" class="glass-panel rounded-3xl p-5 sm:p-8 relative overflow-hidden border border-[var(--gold)]/40">
+        <div class="pointer-events-none absolute -right-16 -top-20 w-80 h-80 rounded-full opacity-25" style="background: radial-gradient(circle, rgba(255, 209, 102, 0.45), transparent 70%);"></div>
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-8 space-y-4">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--gold)]/15 border border-[var(--gold)]/45 font-mono-tech text-[11px] uppercase tracking-widest text-[var(--gold)]">
+              <span>★ Section 3 · $10/Mo Vice Club</span>
+              <span>·</span>
+              <span>10% Off Lifetime</span>
             </div>
-            <div class="card-footer">
-              <span class="slot-badge" data-slot-label="sideA_apparel">Slot: sideA_apparel</span>
-              <a class="btn btn-accent" data-whop-link="sideA_apparel" href="#courtside">Join Waitlist</a>
+            <h2 class="font-cover text-3xl sm:text-5xl text-white leading-[1.02]">
+              $10/Month. 10% Off Lifetime Across Every Drop.
+            </h2>
+            <p class="text-sm sm:text-base text-[var(--muted)] max-w-2xl leading-relaxed">
+              Lock in a permanent 10% lifetime member discount across every physical streetwear set, resort capsule, and 2K digital release—plus 48-hour early checkout access before public links open.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1 font-mono-tech text-xs">
+              <div class="rounded-2xl border border-[var(--gold)]/35 bg-black/55 p-3.5 flex items-start gap-2.5">
+                <span class="text-[var(--gold)] font-bold">01</span>
+                <div>
+                  <div class="text-white font-semibold">10% Off Lifetime Member Rate</div>
+                  <p class="text-[11px] text-[var(--muted)] mt-0.5">Automatic 10% off every apparel piece, cabana set, and 2K digital offer for life while your $10 pass stays active.</p>
+                </div>
+              </div>
+              <div class="rounded-2xl border border-white/10 bg-black/45 p-3.5 flex items-start gap-2.5">
+                <span class="text-[var(--gold)] font-bold">02</span>
+                <div>
+                  <div class="text-white font-semibold">48-Hour Early Drop &amp; Colorway Lock</div>
+                  <p class="text-[11px] text-[var(--muted)] mt-0.5">Claim limited Vice washes and small-batch set sizes two days before public sellouts.</p>
+                </div>
+              </div>
+              <div class="rounded-2xl border border-white/10 bg-black/45 p-3.5 flex items-start gap-2.5">
+                <span class="text-[var(--cyan)] font-bold">03</span>
+                <div>
+                  <div class="text-white font-semibold">Seasonal 2K Overlay &amp; Build Refreshes</div>
+                  <p class="text-[11px] text-[var(--muted)] mt-0.5">Fresh seasonal scorebugs, stinger wipes, and updated MyCareer build sheets dropped in the vault.</p>
+                </div>
+              </div>
+              <div class="rounded-2xl border border-white/10 bg-black/45 p-3.5 flex items-start gap-2.5">
+                <span class="text-[var(--cyan)] font-bold">04</span>
+                <div>
+                  <div class="text-white font-semibold">VIP Courtside Locker &amp; Run Priority</div>
+                  <p class="text-[11px] text-[var(--muted)] mt-0.5">Priority squad invites for streamed 5v5 Rec runs, giveaways, and secret restock keys.</p>
+                </div>
+              </div>
             </div>
-          </article>
-          <article class="card">
-            <div>
-              <div class="rack-cat">Side B · Summer &amp; Swim</div>
-              <h3>Resort Sets &amp; Quick-Dry Swimsuits</h3>
-              <p>Breathable pool-to-court trunks, sheer cover layers, and matching summer sets staged for restock.</p>
+          </div>
+
+          <!-- Membership Access Card -->
+          <div class="lg:col-span-4 rounded-2xl border border-[var(--gold)]/45 bg-black/60 p-5 space-y-4">
+            <div class="flex items-center justify-between font-mono-tech text-[11px] uppercase tracking-wider">
+              <span class="text-[var(--gold)]">10% Off Lifetime Pass</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-[var(--gold)]/20 text-[var(--gold)] font-semibold">Whop Ready</span>
             </div>
-            <div class="card-footer">
-              <span class="slot-badge" data-slot-label="sideB_swim">Slot: sideB_swim</span>
-              <a class="btn btn-accent" data-whop-link="sideB_swim" href="#courtside">Join Waitlist</a>
+            <div class="flex items-baseline gap-2">
+              <span class="font-cover text-5xl sm:text-6xl text-white">$10</span>
+              <span class="font-mono-tech text-xs text-[var(--muted)]">/ month · locks 10% off lifetime</span>
             </div>
-          </article>
+            <p class="text-xs text-[var(--muted)] leading-relaxed">
+              One set or hoodie pays back your monthly pass immediately—plus you keep 10% off every future drop &amp; digital pack.
+            </p>
+            <a id="membershipWhopCta" data-whop-link="vip_membership" href="https://whop.com/checkout/plan_lV24LlXOaoDOr" class="block btn-press text-center font-mono-tech text-xs uppercase tracking-wider py-3.5 px-5 rounded-full bg-[var(--gold)] text-[#140a05] font-bold hover:opacity-95" target="_blank" rel="noopener noreferrer">
+              Lock $10/Mo · 10% Off Lifetime →
+            </a>
+            <div class="flex items-center justify-between pt-2 border-t border-white/10 font-mono-tech text-[10px] text-[var(--muted)]">
+              <span>Slot: vip_membership</span>
+              <span class="text-[var(--cyan)]">Instant Whop Sync</span>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section class="block" id="gaming">
-        <div class="section-head">
-          <h2>Side C · 2K Streaming Digital Lineup</h2>
-          <p>Four niched digital packs wired to Whop checkout slots.</p>
-        </div>
-        <div class="grid-4">
-          <article class="card">
-            <div>
-              <div class="rack-cat">Overlay · OBS / Streamlabs</div>
-              <h3>Rec HUD Overlay Pack</h3>
-              <p>Clean scoreboard frames, player cards, and low-opacity chat panels for 5v5 Rec broadcasts.</p>
-            </div>
-            <div class="card-footer">
-              <span class="slot-badge">sideC_hud</span>
-              <a class="btn btn-ghost" data-whop-link="sideC_hud" href="#courtside">Get Pack</a>
-            </div>
-          </article>
-          <article class="card">
-            <div>
-              <div class="rack-cat">Transitions · .WEBM</div>
-              <h3>Tunnel Walkout Stingers</h3>
-              <p>Arena-inspired stinger cuts with soft amethyst light leaks for BRB, lineup, and post-game swaps.</p>
-            </div>
-            <div class="card-footer">
-              <span class="slot-badge">sideC_stingers</span>
-              <a class="btn btn-ghost" data-whop-link="sideC_stingers" href="#courtside">Get Pack</a>
-            </div>
-          </article>
-          <article class="card">
-            <div>
-              <div class="rack-cat">Planner · Template</div>
-              <h3>MyCareer Build Sheet</h3>
-              <p>Attribute calculators, badge checkpoints, and cap-breaker trackers formatted for stream overlays.</p>
-            </div>
-            <div class="card-footer">
-              <span class="slot-badge">sideC_build</span>
-              <a class="btn btn-ghost" data-whop-link="sideC_build" href="#courtside">Get Pack</a>
-            </div>
-          </article>
-          <article class="card">
-            <div>
-              <div class="rack-cat">Widgets · Live Ticker</div>
-              <h3>Court Cam / Live Ticker Pack</h3>
-              <p>Bottom-third stat crawlers, streak counters, and tip-off alerts built for live 2K sessions.</p>
-            </div>
-            <div class="card-footer">
-              <span class="slot-badge">sideC_ticker</span>
-              <a class="btn btn-ghost" data-whop-link="sideC_ticker" href="#courtside">Get Pack</a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="block" id="courtside">
-        <div class="card">
+      <!-- Courtside Gamer Tag Capture (STRICTLY Email, Phone Number, Gamer Tag ONLY) -->
+      <section id="courtside" class="glass-panel rounded-3xl p-5 sm:p-8 space-y-5">
+        <div class="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <div class="eyebrow">Exclusive 2K Group · No Age Prompt</div>
-            <h2>Courtside Gamer Tag Access</h2>
-            <p>Drop your email, phone number, and gamer tag to hold a spot in the private 2K run &amp; restock alert list.</p>
+            <p class="font-mono-tech text-xs uppercase tracking-[0.2em] text-[#ff7597]">Exclusive 2K Group</p>
+            <h2 class="font-cover text-3xl sm:text-5xl text-white mt-0.5">Courtside Gamer Tag</h2>
+            <p class="text-sm text-[var(--muted)] mt-1">
+              Drop your email, phone number, and gamer tag to hold a spot in the private 2K group &amp; Drop 03 restock pings.
+            </p>
           </div>
-          <form id="courtsideForm">
-            <div class="capture-grid">
-              <div class="field">
-                <label for="csEmail">Email</label>
-                <input id="csEmail" type="email" required placeholder="you@example.com" />
-              </div>
-              <div class="field">
-                <label for="csPhone">Phone Number</label>
-                <input id="csPhone" type="tel" required placeholder="(555) 234-5678" />
-              </div>
-              <div class="field">
-                <label for="csTag">Gamer Tag</label>
-                <input id="csTag" type="text" required placeholder="Section3Guard" />
-              </div>
-            </div>
-            <div style="margin-top: 14px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
-              <button class="btn btn-accent" type="submit">Lock Courtside Tag</button>
-              <span class="status-msg" id="csStatus" role="status"></span>
-            </div>
-          </form>
+          <span id="rosterBadge" class="font-mono-tech text-xs px-3.5 py-1.5 rounded-full border border-[var(--line)] bg-black/40 text-[var(--cyan)]">0 Rostered Locally</span>
         </div>
+
+        <form id="courtsideForm" class="grid grid-cols-1 sm:grid-cols-3 gap-4" novalidate="">
+          <div>
+            <label for="csEmail" class="block font-mono-tech text-[11px] uppercase tracking-wider text-[var(--muted)] mb-1.5">Email</label>
+            <input id="csEmail" type="email" required="" placeholder="hooper@section3.gg" class="w-full rounded-xl bg-black/45 border border-[var(--line)] px-4 py-3 text-sm text-white focus:outline-none focus:border-[#ff2e63]">
+          </div>
+          <div>
+            <label for="csPhone" class="block font-mono-tech text-[11px] uppercase tracking-wider text-[var(--muted)] mb-1.5">Phone Number</label>
+            <input id="csPhone" type="tel" required="" placeholder="(555) 234-5678" class="w-full rounded-xl bg-black/45 border border-[var(--line)] px-4 py-3 text-sm text-white focus:outline-none focus:border-[#ff2e63]">
+          </div>
+          <div>
+            <label for="csTag" class="block font-mono-tech text-[11px] uppercase tracking-wider text-[var(--muted)] mb-1.5">Gamer Tag</label>
+            <input id="csTag" type="text" required="" placeholder="Section3_2K" class="w-full rounded-xl bg-black/45 border border-[var(--line)] px-4 py-3 text-sm text-white focus:outline-none focus:border-[#ff2e63]">
+          </div>
+          <div class="sm:col-span-3 flex flex-wrap items-center gap-4 pt-1">
+            <button type="submit" class="btn-press font-mono-tech text-xs uppercase tracking-wider px-6 py-3 rounded-full bg-[#ff2e63] text-white font-semibold hover:bg-[#ff4b79] cursor-pointer">
+              Lock Courtside Tag
+            </button>
+            <span id="csStatus" class="font-mono-tech text-xs text-[var(--cyan)]" role="status"></span>
+          </div>
+        </form>
       </section>
     </main>
 
-    <footer>
-      <span>SECTION 3 · Drop 03 (Static Storefront)</span>
-      <span>Curated by: Dreams Work Solutions</span>
+    <!-- Footer -->
+    <footer class="glass-panel rounded-2xl px-5 py-4 flex flex-wrap items-center justify-between gap-3 font-mono-tech text-xs text-[var(--muted)]">
+      <span>SECTION 3 · Drop 03 · Section3.github.io</span>
+      <span class="text-white font-medium">Curated by: Dreams Work Solutions</span>
     </footer>
   </div>
 
   <!-- Whop Link Stager Drawer -->
-  <div class="drawer-backdrop" id="stagerDrawer" aria-hidden="true">
-    <aside class="drawer" role="dialog" aria-label="Whop Link Stager">
-      <div style="display:flex; justify-content:space-between; align-items:center;">
+  <div id="stagerDrawer" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm justify-end" aria-hidden="true">
+    <aside class="w-full max-w-lg h-full bg-[#14050b] border-l border-[var(--line)] p-6 overflow-y-auto flex flex-col gap-5">
+      <div class="flex items-center justify-between border-b border-[var(--line)] pb-4">
         <div>
-          <div class="eyebrow" style="margin:0;">LocalStorage Config</div>
-          <h3 style="margin:2px 0 0; font-family:'Cormorant Garamond',serif; font-size:1.6rem;">Whop Link Stager</h3>
+          <p class="font-mono-tech text-[11px] uppercase tracking-widest text-[#ff7597]">localStorage + Memory Fallback</p>
+          <h3 class="font-cover text-2xl text-white">Whop Link Stager</h3>
         </div>
-        <button class="btn btn-ghost" id="closeStagerBtn" type="button">Close</button>
+        <button id="closeStagerBtn" type="button" class="btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full border border-[var(--line)] text-white hover:bg-white/10 cursor-pointer">
+          Close
+        </button>
       </div>
-      <div id="slotRows"></div>
-      <div style="display:flex; gap:8px; flex-wrap:wrap;">
-        <button class="btn btn-accent" id="saveSlotsBtn" type="button">Save to localStorage</button>
-        <button class="btn btn-ghost" id="exportSlotsBtn" type="button">Export JSON + JS</button>
+      <div id="slotRows" class="space-y-3"></div>
+      <div class="flex flex-wrap gap-2.5">
+        <button id="saveSlotsBtn" type="button" class="btn-press font-mono-tech text-xs px-4 py-2.5 rounded-full bg-[#ff2e63] text-white font-semibold hover:bg-[#ff4b79] cursor-pointer">
+          Save to localStorage
+        </button>
+        <button id="exportSlotsBtn" type="button" class="btn-press font-mono-tech text-xs px-4 py-2.5 rounded-full border border-[var(--cyan)]/60 text-[var(--cyan)] hover:bg-[var(--cyan)]/10 cursor-pointer">
+          Export JSON + JS
+        </button>
+        <button id="drawerDownloadHtmlBtn" type="button" class="btn-press font-mono-tech text-xs px-4 py-2.5 rounded-full bg-[var(--cyan)] text-[#071216] font-semibold hover:opacity-90 cursor-pointer">
+          ⬇ Download index.html
+        </button>
+        <button id="copyFullHtmlBtn" type="button" class="btn-press font-mono-tech text-xs px-4 py-2.5 rounded-full border border-white/25 text-white hover:bg-white/10 cursor-pointer">
+          Copy Full HTML
+        </button>
       </div>
-      <textarea class="export-box" id="exportBox" readonly placeholder="Click Export JSON + JS to copy baked config..."></textarea>
+      <p id="exportStatusMsg" class="font-mono-tech text-[11px] text-[var(--cyan)] min-h-[16px]" role="status"></p>
+      <textarea id="exportBox" readonly="" rows="8" class="w-full rounded-xl bg-black/55 border border-[var(--line)] p-3 font-mono-tech text-[11px] text-[#f4e4ea]" placeholder="Click Export JSON + JS or Copy Full HTML to grab baked code..."></textarea>
     </aside>
   </div>
 
-  <script>
-    const RACK_ITEMS = [
-      { cat: "Shorts", title: "Court Mesh Short", meta: "Alabaster / Amethyst Trim · Drop 03" },
-      { cat: "Shirts", title: "Boxy Studio Tee", meta: "280 GSM Combed Cotton · Side A" },
-      { cat: "Pants", title: "Pleated Track Trouser", meta: "Relaxed Taper · Side A" },
-      { cat: "Swimsuits", title: "Lido Swim Trunk", meta: "Quick-Dry Fog · Side B" },
-      { cat: "Hoodies", title: "Washed Fleece Hoodie", meta: "Muted Lavender · Restock" },
-      { cat: "Shorts", title: "Tunnel Cargo Short", meta: "Ripstop Slate · Drop 03" },
-      { cat: "Swimsuits", title: "Cabana Boardshort", meta: "UV Finish · Side B" },
-      { cat: "Shirts", title: "Mesh Jersey Tank", meta: "Open Knit · Side A" }
-    ];
+  <script id="section3AppScript">
+    (function () {
+      const STORAGE_KEY = "section3_whop_links_v2";
+      const COURTSIDE_KEY = "section3_courtside_roster_v1";
+      const BAKED_WHOP_LINKS = {
+  "vip_membership": "https://whop.com/checkout/plan_lV24LlXOaoDOr",
+  "sideA_apparel": "https://whop.com/section3clothing/section-3-side-a-streetwear-drop-03-wait-list/",
+  "sideB_swim": "https://whop.com/section3clothing/section-3-side-b-swim-resort-wait-list",
+  "sideC_hud": "https://whop.com/section3clothing/section-3-2k-rec-hud-overlay-pack",
+  "sideC_stingers": "https://whop.com/section3clothing/section-3-tunnel-walkout-stingers",
+  "sideC_build": "https://whop.com/section3clothing/section-3-mycareer-build-sheet",
+  "sideC_ticker": "https://whop.com/section3clothing/section-3-court-cam-live-ticker-pack",
+  "sideC_dfy": "https://whop.com/section3clothing/done-for-you-creator-storefront-whop-stream-launch"
+}; // BAKED_LINKS_MARKER
 
-    const WHOP_SLOTS = [
-      { key: "sideA_apparel", label: "Side A — Apparel Waitlist" },
-      { key: "sideB_swim", label: "Side B — Summer / Swim Waitlist" },
-      { key: "sideC_hud", label: "Side C — Rec HUD Overlay Pack" },
-      { key: "sideC_stingers", label: "Side C — Tunnel Walkout Stingers" },
-      { key: "sideC_build", label: "Side C — MyCareer Build Sheet" },
-      { key: "sideC_ticker", label: "Side C — Court Cam / Live Ticker Pack" }
-    ];
+      const WHOP_SLOTS = [
+        { key: "vip_membership", label: "VIP Club ($10/mo) — 10% Off Lifetime Membership" },
+        { key: "sideA_apparel", label: "Side A — Apparel Waitlist" },
+        { key: "sideB_swim", label: "Side B — Swim & Resort Waitlist" },
+        { key: "sideC_hud", label: "Side C — Rec HUD Overlay Pack" },
+        { key: "sideC_stingers", label: "Side C — Tunnel Walkout Stingers" },
+        { key: "sideC_build", label: "Side C — MyCareer Build Sheet" },
+        { key: "sideC_ticker", label: "Side C — Court Cam / Live Ticker Pack" },
+        { key: "sideC_dfy", label: "Side C (05) — Done-For-You Brand & Stream System" }
+      ];
 
-    const STORAGE_KEY = "section3_whop_links_v1";
-    const COURTSIDE_KEY = "section3_courtside_v1";
+      const OFFER_COLORWAYS = {
+        crimson: { name: "Crimson Vice", hex: "#ff2e63", trim: "#ffd166" },
+        obsidian: { name: "Obsidian Ink", hex: "#262330", trim: "#ff2e63" },
+        cyan: { name: "Biscayne Cyan", hex: "#5ce1e6", trim: "#ffffff" },
+        gold: { name: "Sandstone Gold", hex: "#ffd166", trim: "#180d06" },
+        violet: { name: "Miami Violet", hex: "#b565ff", trim: "#5ce1e6" },
+        bone: { name: "Alabaster Chalk", hex: "#efe8ec", trim: "#ff2e63" }
+      };
 
-    function loadLinks() {
-      try {
-        return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {};
-      } catch {
-        return {};
-      }
-    }
-
-    function applyLinksToPage() {
-      const links = loadLinks();
-      document.querySelectorAll("[data-whop-link]").forEach((el) => {
-        const key = el.getAttribute("data-whop-link");
-        const url = (links[key] || "").trim();
-        if (url) {
-          el.href = url;
-          el.target = "_blank";
-          el.rel = "noopener noreferrer";
-        } else {
-          el.href = "#courtside";
-          el.removeAttribute("target");
+      const SIDE_A_ITEMS = [
+        {
+          cat: "Shorts",
+          code: "S3-SH03",
+          name: "Mesh Court Shorts",
+          price: "$68",
+          numPrice: 68,
+          silhouette: "shorts",
+          colors: ["crimson", "obsidian", "cyan", "gold"],
+          desc: "Breathable 7-inch hardwood cut with double-lined mesh & contrast court piping."
+        },
+        {
+          cat: "Shirts",
+          code: "S3-TS03",
+          name: "Heavyweight Boxy Tee",
+          price: "$54",
+          numPrice: 54,
+          silhouette: "tee",
+          colors: ["obsidian", "bone", "crimson", "violet"],
+          desc: "300 GSM garment-dyed cotton structured for pregame tunnel walkouts."
+        },
+        {
+          cat: "Pants",
+          code: "S3-PT03",
+          name: "Warm-Up Snap Pants",
+          price: "$112",
+          numPrice: 112,
+          silhouette: "pants",
+          colors: ["obsidian", "crimson", "violet", "cyan"],
+          desc: "Articulated knees with full tear-away side-seam hardware & ankle cuffs."
+        },
+        {
+          cat: "Hoodies",
+          code: "S3-HD03",
+          name: "Locker Fleece Hoodie",
+          price: "$128",
+          numPrice: 128,
+          silhouette: "hoodie",
+          colors: ["crimson", "obsidian", "violet", "bone"],
+          desc: "Drop-shoulder 520 GSM fleece with double-layer hood & tonal chest crest."
         }
+      ];
+
+      const SIDE_B_ITEMS = [
+        {
+          cat: "Swimsuits",
+          code: "S3-SW03",
+          name: "Poolside Swim Trunks",
+          price: "$64",
+          numPrice: 64,
+          silhouette: "shorts",
+          colors: ["cyan", "crimson", "gold", "violet"],
+          desc: "Quick-dry Vice dusk trunks with breathable mesh liner & matte drawcords."
+        },
+        {
+          cat: "Resort Set",
+          code: "S3-RS03",
+          name: "Cabana Camp 2-Piece Set",
+          price: "$118",
+          numPrice: 118,
+          silhouette: "set",
+          colors: ["gold", "cyan", "crimson", "bone"],
+          desc: "Open-collar resort camp shirt paired with matching relaxed drawstring shorts."
+        },
+        {
+          cat: "Resort Layer",
+          code: "S3-CV03",
+          name: "Sheer Dusk Resort Set Layer",
+          price: "$76",
+          numPrice: 76,
+          silhouette: "tee",
+          colors: ["violet", "bone", "cyan", "obsidian"],
+          desc: "Lightweight open-weave poolside overshirt built for Miami night breezes."
+        }
+      ];
+
+      const selectedOfferColors = {};
+      SIDE_A_ITEMS.concat(SIDE_B_ITEMS).forEach((item) => {
+        selectedOfferColors[item.code] = item.colors[0];
       });
-    }
 
-    // Rack rendering
-    let currentFilter = "all";
-    const rackTrack = document.getElementById("rackTrack");
+      function renderGarmentPreviewSvg(silhouette, hex, trim) {
+        if (silhouette === "shorts") {
+          return `<svg viewBox="0 0 48 48" class="w-10 h-10 shrink-0" fill="none">
+            <path d="M10 10H38L41 36H26L24 25L22 36H7L10 10Z" fill="${hex}" stroke="${trim}" stroke-width="2" stroke-linejoin="round"/>
+            <line x1="10" y1="15" x2="38" y2="15" stroke="${trim}" stroke-width="1.6" stroke-opacity="0.75"/>
+          </svg>`;
+        }
+        if (silhouette === "pants") {
+          return `<svg viewBox="0 0 48 48" class="w-10 h-10 shrink-0" fill="none">
+            <path d="M13 7H35L38 41H27L24 19L21 41H10L13 7Z" fill="${hex}" stroke="${trim}" stroke-width="2" stroke-linejoin="round"/>
+            <line x1="35.5" y1="13" x2="37" y2="37" stroke="${trim}" stroke-width="1.5" stroke-dasharray="2 2"/>
+          </svg>`;
+        }
+        if (silhouette === "hoodie") {
+          return `<svg viewBox="0 0 48 48" class="w-10 h-10 shrink-0" fill="none">
+            <path d="M17 11C19 7 29 7 31 11L41 17L37 24L33 21V39H15V21L11 24L7 17L17 11Z" fill="${hex}" stroke="${trim}" stroke-width="2" stroke-linejoin="round"/>
+            <rect x="19" y="28" width="10" height="6" rx="2" stroke="${trim}" stroke-width="1.4" stroke-opacity="0.8"/>
+          </svg>`;
+        }
+        if (silhouette === "set") {
+          return `<svg viewBox="0 0 48 48" class="w-10 h-10 shrink-0" fill="none">
+            <path d="M16 7H32L39 12L36 18L32 16V25H16V16L12 18L9 12L16 7Z" fill="${hex}" stroke="${trim}" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M15 28H33L35 41H25.5L24 34L22.5 41H13L15 28Z" fill="${hex}" stroke="${trim}" stroke-width="1.8" stroke-linejoin="round"/>
+          </svg>`;
+        }
+        return `<svg viewBox="0 0 48 48" class="w-10 h-10 shrink-0" fill="none">
+          <path d="M16 10H32L41 16L37 23L33 20V39H15V20L11 23L7 16L16 10Z" fill="${hex}" stroke="${trim}" stroke-width="2" stroke-linejoin="round"/>
+        </svg>`;
+      }
 
-    function renderRack() {
-      const list = currentFilter === "all"
-        ? RACK_ITEMS
-        : RACK_ITEMS.filter((i) => i.cat === currentFilter);
-      const doubled = [...list, ...list];
-      rackTrack.innerHTML = doubled.map((item) => `
-        <div class="rack-item">
-          <div>
-            <div class="rack-cat">${item.cat}</div>
-            <h3 class="rack-title">${item.title}</h3>
-          </div>
-          <div class="rack-meta">${item.meta}</div>
-        </div>
-      `).join("");
-    }
+      const SIDE_C_ITEMS = [
+        {
+          key: "sideC_hud",
+          tag: "OBS / STREAMLABS · 1080P & 4K",
+          title: "Rec HUD Overlay Pack",
+          price: "$29",
+          desc: "Broadcast-grade 5v5 Rec & Pro-Am HUD engineered to keep court vision clean while highlighting squad stats.",
+          perks: ["4K/1080p Scorebug & Shot-Clock Frames", "5-Stack Teammate Takeover & Grade Bars", "Low-Opacity Chat & Facecam Borders"]
+        },
+        {
+          key: "sideC_stingers",
+          tag: "ALPHA .WEBM / .MOV · 60FPS",
+          title: "Tunnel Walkout Stingers",
+          price: "$34",
+          desc: "60fps transparent transitions inspired by arena tunnel walkouts and Vice dusk broadcast wipes.",
+          perks: ["3 Arena Walkout & Flashbulb Stingers", "Starting-5 Lineup & BRB Scene Loops", "Pre-keyed .WEBM (OBS Plug-and-Play)"]
+        },
+        {
+          key: "sideC_build",
+          tag: "INTERACTIVE SHEET + OVERLAY CARD",
+          title: "MyCareer Build Sheet",
+          price: "$19",
+          desc: "Plan cap-breakers, badge thresholds, and animation unlocks—plus export a clean build card for chat.",
+          perks: ["Cap-Breaker & Badge Tier Calculator", "Jump-Shot & Dunk Package Unlock Matrix", "PNG/OBS Stream Build Showcase Card"]
+        },
+        {
+          key: "sideC_ticker",
+          tag: "BROWSER SOURCE · LIVE TELEMETRY",
+          title: "Court Cam / Live Ticker Pack",
+          price: "$39",
+          desc: "Customizable lower-third broadcast crawler for live win streaks, open squad spots, and drop alerts.",
+          perks: ["Live Win-Streak & Record Counter", "Scrolling Gamer Tag / Open Run Ticker", "1-Click Colorway Sync (Crimson / Cyan / Gold)"]
+        },
+        {
+          key: "sideC_dfy",
+          featuredDfy: true,
+          tag: "OFFER 05 · FLAGSHIP DONE-FOR-YOU ARCHITECTURE",
+          title: "Done-For-You Creator Storefront, Whop & Stream Launch",
+          price: "$497",
+          desc: "Want this entire setup built custom for your brand or stream? We engineer your interactive storefront, wire your Whop checkout & membership passes, and package your custom broadcast graphics end-to-end.",
+          perks: [
+            "Custom Single-File Interactive Storefront + $0 Cloud Hosting Setup",
+            "Full Whop Storefront, Membership Tier & Instant Delivery Wiring",
+            "Bespoke Branded HUD, Stinger Wipes & Launch Strategy Walkthrough"
+          ]
+        }
+      ];
 
-    document.querySelectorAll("[data-filter]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll("[data-filter]").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        currentFilter = btn.dataset.filter;
-        renderRack();
+      const RACK_PIECES = [
+        { cat: "Shorts", code: "S3-SH03", name: "Mesh Court Shorts", price: "$68", slot: "sideA_apparel" },
+        { cat: "Shirts", code: "S3-TS03", name: "Heavyweight Boxy Tee", price: "$54", slot: "sideA_apparel" },
+        { cat: "Pants", code: "S3-PT03", name: "Warm-Up Snap Pants", price: "$112", slot: "sideA_apparel" },
+        { cat: "Hoodies", code: "S3-HD03", name: "Locker Fleece Hoodie", price: "$128", slot: "sideA_apparel" },
+        { cat: "Swimsuits", code: "S3-SW03", name: "Poolside Swim Trunks", price: "$64", slot: "sideB_swim" },
+        { cat: "Shorts", code: "S3-RS03", name: "Cabana Camp Short", price: "$72", slot: "sideB_swim" }
+      ];
+
+      const SWATCH_THEMES = {
+        crimson: { name: "Crimson Vice", accent: "#ff2e63", glow: "rgba(255, 46, 99, 0.28)" },
+        cyan: { name: "Sunset Cyan", accent: "#5ce1e6", glow: "rgba(92, 225, 230, 0.26)" },
+        gold: { name: "Court Gold", accent: "#ffd166", glow: "rgba(255, 209, 102, 0.26)" },
+        violet: { name: "Neon Violet", accent: "#b565ff", glow: "rgba(181, 101, 255, 0.28)" }
+      };
+
+      let memoryLinks = {};
+      let memoryRoster = [];
+      let rackFilter = "all";
+      let apparelFilter = "all";
+      let rackMotionLabel = "Live Glide";
+      let activeSwatch = "crimson";
+
+      // Safe localStorage helpers with in-memory fallback for sandboxed iframes
+      function readStorage(key, fallback) {
+        try {
+          const raw = window.localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (err) {
+          return fallback;
+        }
+      }
+
+      function writeStorage(key, value) {
+        try {
+          window.localStorage.setItem(key, JSON.stringify(value));
+          return true;
+        } catch (err) {
+          return false;
+        }
+      }
+
+      function loadLinks() {
+        const stored = readStorage(STORAGE_KEY, null);
+        const merged = Object.assign({}, BAKED_WHOP_LINKS);
+        const custom = stored && typeof stored === "object" ? stored : memoryLinks;
+        if (custom && typeof custom === "object") {
+          Object.keys(custom).forEach((k) => {
+            const val = (custom[k] || "").trim();
+            if (val) merged[k] = val;
+          });
+        }
+        return merged;
+      }
+
+      function escapeHtml(str) {
+        return String(str == null ? "" : str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function applyWhopLinks() {
+        const links = loadLinks();
+        document.querySelectorAll("[data-whop-link]").forEach((el) => {
+          const key = el.getAttribute("data-whop-link");
+          const url = (links[key] || "").trim();
+          if (url) {
+            el.setAttribute("href", url);
+            el.setAttribute("target", "_blank");
+            el.setAttribute("rel", "noopener noreferrer");
+          } else {
+            el.setAttribute("href", "#courtside");
+            el.removeAttribute("target");
+            el.removeAttribute("rel");
+          }
+        });
+      }
+
+      function renderStoreSides() {
+        const links = loadLinks();
+
+        // Side A: Streetwear Apparel with Live Color Pic Options + 10% Member Rate
+        const sideAGrid = document.getElementById("sideAGrid");
+        if (sideAGrid) {
+          const sideAList = apparelFilter === "all"
+            ? SIDE_A_ITEMS
+            : SIDE_A_ITEMS.filter((item) => item.cat === apparelFilter);
+          const sideAUrl = (links.sideA_apparel || "").trim();
+
+          sideAGrid.innerHTML = sideAList.map((item) => {
+            const activeColorKey = selectedOfferColors[item.code] || item.colors[0];
+            const cw = OFFER_COLORWAYS[activeColorKey] || OFFER_COLORWAYS.crimson;
+            const memberPrice = "$" + Math.round(item.numPrice * 0.9);
+            const swatchesHtml = item.colors.map((cKey) => {
+              const sw = OFFER_COLORWAYS[cKey];
+              const isSelected = cKey === activeColorKey;
+              return `<button
+                type="button"
+                data-offer-code="${escapeHtml(item.code)}"
+                data-offer-color="${escapeHtml(cKey)}"
+                title="${escapeHtml(sw.name)}"
+                aria-label="Select ${escapeHtml(sw.name)} for ${escapeHtml(item.name)}"
+                class="offer-color-btn btn-press w-5 h-5 rounded-full cursor-pointer transition-transform ${isSelected ? "ring-2 ring-white scale-110" : "border border-white/30 opacity-80 hover:opacity-100"}"
+                style="background:${sw.hex};"
+              ></button>`;
+            }).join("");
+
+            return `
+              <article class="glass-card rounded-2xl p-4 flex flex-col justify-between gap-3.5" style="box-shadow: inset 0 0 26px ${cw.hex}1f;">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between font-mono-tech text-[10px] text-[#ff7597]">
+                    <span>${escapeHtml(item.code)} · ${escapeHtml(item.cat)}</span>
+                    <div class="text-right">
+                      <span class="text-white font-semibold">${escapeHtml(item.price)}</span>
+                      <span class="ml-1 text-[var(--gold)]">(${memberPrice} VIP)</span>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-3 rounded-xl border border-white/10 bg-black/45 p-2.5">
+                    ${renderGarmentPreviewSvg(item.silhouette, cw.hex, cw.trim)}
+                    <div>
+                      <h3 class="font-cover text-xl text-white leading-tight">${escapeHtml(item.name)}</h3>
+                      <div class="font-mono-tech text-[10px]" style="color:${cw.hex === "#262330" ? "#d4bec6" : cw.hex};">
+                        Color: ${escapeHtml(cw.name)}
+                      </div>
+                    </div>
+                  </div>
+                  <p class="text-xs text-[var(--muted)] leading-relaxed">${escapeHtml(item.desc)}</p>
+
+                  <!-- Color Picker Options Under Offer -->
+                  <div class="pt-2 border-t border-white/10 flex items-center justify-between gap-2">
+                    <span class="font-mono-tech text-[10px] uppercase tracking-wider text-[var(--muted)]">Pick Color:</span>
+                    <div class="flex items-center gap-2">
+                      ${swatchesHtml}
+                    </div>
+                  </div>
+                </div>
+                <a href="${escapeHtml(sideAUrl || "#courtside")}" ${sideAUrl ? 'target="_blank" rel="noopener noreferrer"' : ""} class="block btn-press text-center font-mono-tech text-xs py-2 rounded-xl border border-[var(--line)] text-white hover:bg-[#ff2e63] hover:border-[#ff2e63]">
+                  ${sideAUrl ? "Order " + escapeHtml(cw.name) + " on Whop" : "Hold " + escapeHtml(cw.name) + " Slot"}
+                </a>
+              </article>
+            `;
+          }).join("");
+        }
+
+        // Side B: Swim & Resort Sets with Live Color Pic Options + 10% Member Rate
+        const sideBGrid = document.getElementById("sideBGrid");
+        if (sideBGrid) {
+          const sideBUrl = (links.sideB_swim || "").trim();
+          sideBGrid.innerHTML = SIDE_B_ITEMS.map((item) => {
+            const activeColorKey = selectedOfferColors[item.code] || item.colors[0];
+            const cw = OFFER_COLORWAYS[activeColorKey] || OFFER_COLORWAYS.cyan;
+            const memberPrice = "$" + Math.round(item.numPrice * 0.9);
+            const swatchesHtml = item.colors.map((cKey) => {
+              const sw = OFFER_COLORWAYS[cKey];
+              const isSelected = cKey === activeColorKey;
+              return `<button
+                type="button"
+                data-offer-code="${escapeHtml(item.code)}"
+                data-offer-color="${escapeHtml(cKey)}"
+                title="${escapeHtml(sw.name)}"
+                aria-label="Select ${escapeHtml(sw.name)} for ${escapeHtml(item.name)}"
+                class="offer-color-btn btn-press w-5 h-5 rounded-full cursor-pointer transition-transform ${isSelected ? "ring-2 ring-white scale-110" : "border border-white/30 opacity-80 hover:opacity-100"}"
+                style="background:${sw.hex};"
+              ></button>`;
+            }).join("");
+
+            return `
+              <article class="glass-card rounded-2xl p-4 space-y-3" style="box-shadow: inset 0 0 24px ${cw.hex}1f;">
+                <div class="flex items-start justify-between gap-3">
+                  <div class="flex items-center gap-3">
+                    <div class="rounded-xl border border-white/10 bg-black/45 p-2">
+                      ${renderGarmentPreviewSvg(item.silhouette, cw.hex, cw.trim)}
+                    </div>
+                    <div>
+                      <div class="font-mono-tech text-[10px] text-[var(--cyan)]">${escapeHtml(item.code)} · ${escapeHtml(item.cat)}</div>
+                      <h3 class="font-cover text-lg text-white leading-snug">${escapeHtml(item.name)}</h3>
+                      <div class="font-mono-tech text-[10px]" style="color:${cw.hex === "#262330" ? "#d4bec6" : cw.hex};">
+                        Wash: ${escapeHtml(cw.name)}
+                      </div>
+                    </div>
+                  </div>
+                  <div class="text-right shrink-0">
+                    <div class="font-mono-tech text-xs text-white font-semibold">${escapeHtml(item.price)}</div>
+                    <div class="font-mono-tech text-[10px] text-[var(--gold)]">${memberPrice} VIP</div>
+                  </div>
+                </div>
+                <p class="text-xs text-[var(--muted)] leading-relaxed">${escapeHtml(item.desc)}</p>
+                <div class="pt-2 border-t border-white/10 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="font-mono-tech text-[10px] uppercase tracking-wider text-[var(--muted)]">Color:</span>
+                    ${swatchesHtml}
+                  </div>
+                  <a href="${escapeHtml(sideBUrl || "#courtside")}" ${sideBUrl ? 'target="_blank" rel="noopener noreferrer"' : ""} class="inline-block btn-press font-mono-tech text-[11px] px-3.5 py-1.5 rounded-full bg-[var(--cyan)]/15 border border-[var(--cyan)]/50 text-[var(--cyan)] hover:bg-[var(--cyan)]/25">
+                    ${sideBUrl ? "Whop · " + escapeHtml(cw.name) : "Hold " + escapeHtml(cw.name)}
+                  </a>
+                </div>
+              </article>
+            `;
+          }).join("");
+        }
+
+        // Bind per-offer color picker swatches across Side A & Side B
+        document.querySelectorAll(".offer-color-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const code = btn.getAttribute("data-offer-code");
+            const colorKey = btn.getAttribute("data-offer-color");
+            if (code && OFFER_COLORWAYS[colorKey]) {
+              selectedOfferColors[code] = colorKey;
+              renderStoreSides();
+            }
+          });
+        });
+
+        // Side C: 5 Upgraded Digital Products (4 Stream Packs + 1 Flagship Full-Width DFY Offer)
+        const sideCGrid = document.getElementById("sideCGrid");
+        if (sideCGrid) {
+          sideCGrid.innerHTML = SIDE_C_ITEMS.map((item) => {
+            const url = (links[item.key] || "").trim();
+            const perksHtml = (item.perks || []).map((perk) => `
+              <li class="flex items-start gap-1.5 text-[11px] text-[#e8d7de]">
+                <span class="${item.featuredDfy ? "text-[var(--gold)]" : "text-[var(--cyan)]"}">▸</span>
+                <span>${escapeHtml(perk)}</span>
+              </li>
+            `).join("");
+
+            if (item.featuredDfy) {
+              return `
+                <article class="glass-card sm:col-span-2 lg:col-span-4 rounded-2xl p-5 sm:p-6 border border-[var(--gold)]/45 bg-gradient-to-r from-[#240813]/95 via-[#180714]/95 to-[#0b151c]/95 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                  <div class="space-y-2.5 max-w-3xl">
+                    <div class="flex flex-wrap items-center gap-2.5 font-mono-tech text-[10px]">
+                      <span class="px-2.5 py-1 rounded-full bg-[var(--gold)]/15 border border-[var(--gold)]/45 text-[var(--gold)] font-semibold">${escapeHtml(item.tag)}</span>
+                      <span class="text-[var(--cyan)]">Curated by Dreams Work Solutions</span>
+                    </div>
+                    <h3 class="font-cover text-2xl sm:text-3xl text-white leading-tight">${escapeHtml(item.title)}</h3>
+                    <p class="text-xs sm:text-sm text-[var(--muted)] leading-relaxed">${escapeHtml(item.desc)}</p>
+                    <ul class="grid grid-cols-1 md:grid-cols-3 gap-2 pt-2 border-t border-white/10 font-mono-tech">
+                      ${perksHtml}
+                    </ul>
+                  </div>
+                  <div class="lg:w-64 shrink-0 rounded-2xl border border-white/10 bg-black/50 p-4 space-y-3 text-center">
+                    <div class="font-mono-tech text-[10px] uppercase tracking-widest text-[var(--muted)]">Turnkey Build Package</div>
+                    <div class="font-cover text-4xl text-white">${escapeHtml(item.price)}</div>
+                    <a href="${escapeHtml(url || "#courtside")}" ${url ? 'target="_blank" rel="noopener noreferrer"' : ""} class="block btn-press text-center font-mono-tech text-xs py-3 px-4 rounded-xl bg-[var(--gold)] text-[#140a05] font-bold hover:opacity-95">
+                      ${url ? "Book DFY Build on Whop" : "Claim DFY Build Slot →"}
+                    </a>
+                    <div class="font-mono-tech text-[10px] text-[var(--muted)]">
+                      Slot: ${escapeHtml(item.key)}
+                    </div>
+                  </div>
+                </article>
+              `;
+            }
+
+            return `
+              <article class="glass-card rounded-2xl p-4 flex flex-col justify-between gap-4">
+                <div class="space-y-2">
+                  <div class="flex items-center justify-between font-mono-tech text-[10px] text-[var(--cyan)]">
+                    <span>${escapeHtml(item.tag)}</span>
+                    <span class="px-2 py-0.5 rounded-full bg-white/10 text-white font-semibold">${escapeHtml(item.price)}</span>
+                  </div>
+                  <h3 class="font-cover text-xl text-white leading-snug">${escapeHtml(item.title)}</h3>
+                  <p class="text-xs text-[var(--muted)] leading-relaxed">${escapeHtml(item.desc)}</p>
+                  <ul class="space-y-1 pt-2 border-t border-white/10 font-mono-tech">
+                    ${perksHtml}
+                  </ul>
+                </div>
+                <div class="space-y-1.5">
+                  <a href="${escapeHtml(url || "#courtside")}" ${url ? 'target="_blank" rel="noopener noreferrer"' : ""} class="block btn-press text-center font-mono-tech text-xs py-2.5 rounded-xl ${url ? "bg-[var(--cyan)] text-[#071216] font-semibold" : "bg-[#ff2e63]/90 text-white font-semibold hover:bg-[#ff4b79]"}">
+                    ${url ? "Instant Whop Download" : "Unlock Pack · " + escapeHtml(item.price)}
+                  </a>
+                  <div class="text-center font-mono-tech text-[10px] text-[var(--muted)]">
+                    Slot: ${escapeHtml(item.key)}
+                  </div>
+                </div>
+              </article>
+            `;
+          }).join("");
+        }
+      }
+
+      function renderSingleLineRack() {
+        const track = document.getElementById("singleRackTrack");
+        if (!track) return;
+        const links = loadLinks();
+        const theme = SWATCH_THEMES[activeSwatch] || SWATCH_THEMES.crimson;
+        const filtered = rackFilter === "all"
+          ? RACK_PIECES
+          : RACK_PIECES.filter((p) => p.cat === rackFilter);
+        const baseList = filtered.length ? filtered : RACK_PIECES;
+        // Duplicate items cleanly so translate3d(-50%) loops seamlessly
+        const loopList = baseList.concat(baseList, baseList);
+
+        track.innerHTML = loopList.map((piece) => {
+          const url = (links[piece.slot] || "").trim();
+          return `
+            <a
+              href="${escapeHtml(url || "#courtside")}"
+              ${url ? 'target="_blank" rel="noopener noreferrer"' : ""}
+              class="w-60 shrink-0 rounded-2xl border border-white/15 bg-black/65 p-3.5 flex flex-col justify-between gap-2.5 no-underline transition-transform hover:-translate-y-0.5"
+              style="box-shadow: inset 0 0 24px ${theme.glow};"
+            >
+              <div class="flex items-center justify-between font-mono-tech text-[10px]">
+                <span style="color:${theme.accent};">${escapeHtml(piece.code)} · ${escapeHtml(piece.cat)}</span>
+                <span class="text-white font-semibold">${escapeHtml(piece.price)}</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <span class="w-3 h-8 rounded-full shrink-0" style="background:${theme.accent}; box-shadow:0 0 12px ${theme.accent};"></span>
+                <div>
+                  <div class="font-cover text-lg text-white leading-tight">${escapeHtml(piece.name)}</div>
+                  <div class="font-mono-tech text-[10px] text-[var(--muted)]">${escapeHtml(theme.name)} Wash</div>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-1.5 border-t border-white/10 font-mono-tech text-[10px] text-[var(--muted)]">
+                <span>${escapeHtml(piece.slot)}</span>
+                <span class="text-white">${url ? "Whop Live ↗" : "Hold Drop →"}</span>
+              </div>
+            </a>
+          `;
+        }).join("");
+
+        const summaryEl = document.getElementById("activeRackSummary");
+        if (summaryEl) {
+          const filterTitle = rackFilter === "all" ? "All Pieces" : rackFilter;
+          summaryEl.textContent = `${filterTitle} · ${rackMotionLabel}`;
+        }
+      }
+
+      // Single-line rack category filter pills
+      document.querySelectorAll("[data-rack-filter]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          rackFilter = btn.getAttribute("data-rack-filter") || "all";
+          document.querySelectorAll("[data-rack-filter]").forEach((b) => {
+            b.className = b === btn
+              ? "rack-filter btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full bg-[#ff2e63] text-white cursor-pointer"
+              : "rack-filter btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer";
+          });
+          const targetSlot = rackFilter === "Swimsuits" ? "sideB_swim" : "sideA_apparel";
+          const slotTag = document.getElementById("activeSlotTag");
+          const heroCta = document.getElementById("heroWhopCta");
+          if (slotTag) slotTag.textContent = targetSlot;
+          if (heroCta) heroCta.setAttribute("data-whop-link", targetSlot);
+          applyWhopLinks();
+          renderSingleLineRack();
+        });
       });
-    });
 
-    document.querySelectorAll("[data-motion]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll("[data-motion]").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        const mode = btn.dataset.motion;
-        rackTrack.classList.remove("paused");
-        if (mode === "calm") rackTrack.style.setProperty("--rack-duration", "62s");
-        if (mode === "live") rackTrack.style.setProperty("--rack-duration", "32s");
-        if (mode === "hold") rackTrack.classList.add("paused");
+      // Side A section category filter pills
+      document.querySelectorAll("[data-apparel-filter]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          apparelFilter = btn.getAttribute("data-apparel-filter") || "all";
+          document.querySelectorAll("[data-apparel-filter]").forEach((b) => {
+            b.className = b === btn
+              ? "apparel-filter btn-press font-mono-tech text-[11px] px-3 py-1 rounded-full bg-[#ff2e63] text-white cursor-pointer"
+              : "apparel-filter btn-press font-mono-tech text-[11px] px-3 py-1 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer";
+          });
+          renderStoreSides();
+        });
       });
-    });
 
-    // Countdown to late-summer 2027 guesstimate (Aug 20, 2027)
-    const targetDate = new Date("2027-08-20T18:00:00Z").getTime();
-    function updateCountdown() {
-      const diff = Math.max(0, targetDate - Date.now());
-      document.getElementById("cdDays").textContent = String(Math.floor(diff / 86400000)).padStart(2, "0");
-      document.getElementById("cdHours").textContent = String(Math.floor((diff % 86400000) / 3600000)).padStart(2, "0");
-      document.getElementById("cdMins").textContent = String(Math.floor((diff % 3600000) / 60000)).padStart(2, "0");
-    }
-    updateCountdown();
-    setInterval(updateCountdown, 60000);
+      // Rack motion speed buttons (Calm / Live / Hold)
+      document.querySelectorAll("[data-motion]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const mode = btn.getAttribute("data-motion");
+          const track = document.getElementById("singleRackTrack");
+          if (track) {
+            track.classList.remove("paused");
+            if (mode === "calm") {
+              track.style.setProperty("--rack-speed", "62s");
+              rackMotionLabel = "Calm Glide";
+            } else if (mode === "live") {
+              track.style.setProperty("--rack-speed", "28s");
+              rackMotionLabel = "Live Glide";
+            } else {
+              track.classList.add("paused");
+              rackMotionLabel = "Rack Held";
+            }
+          }
+          document.querySelectorAll("[data-motion]").forEach((b) => {
+            b.className = b === btn
+              ? "motion-btn btn-press font-mono-tech text-xs px-3 py-1.5 rounded-full bg-[var(--cyan)]/20 text-[var(--cyan)] border border-[var(--cyan)]/60 cursor-pointer"
+              : "motion-btn btn-press font-mono-tech text-xs px-3 py-1.5 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer";
+          });
+          renderSingleLineRack();
+        });
+      });
 
-    // Drawer logic
-    const drawer = document.getElementById("stagerDrawer");
-    const slotRows = document.getElementById("slotRows");
+      // Colorway Swatches + 3D Poster Tilt
+      document.querySelectorAll("[data-swatch]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const key = btn.getAttribute("data-swatch");
+          if (!SWATCH_THEMES[key]) return;
+          activeSwatch = key;
+          document.querySelectorAll("[data-swatch]").forEach((b) => {
+            b.className = b === btn
+              ? "swatch-btn btn-press w-8 h-8 rounded-full border-2 border-white cursor-pointer scale-110"
+              : "swatch-btn btn-press w-8 h-8 rounded-full border border-white/30 cursor-pointer";
+          });
+          const washName = document.getElementById("activeWashName");
+          if (washName) washName.textContent = SWATCH_THEMES[key].name;
+          renderSingleLineRack();
+        });
+      });
 
-    function renderDrawer() {
-      const links = loadLinks();
-      slotRows.innerHTML = WHOP_SLOTS.map((slot) => {
-        const val = links[slot.key] || "";
-        const isLive = Boolean(val.trim());
-        return `
-          <div class="slot-row">
-            <div class="slot-top">
-              <span>${slot.label}</span>
-              <span class="${isLive ? "badge-live" : "badge-staged"}">${isLive ? "Live URL" : "Staged"}</span>
-            </div>
-            <input
-              type="url"
-              data-slot-input="${slot.key}"
-              value="${val.replace(/"/g, "&quot;")}"
-              placeholder="https://whop.com/checkout/..."
-              style="padding:9px 11px; border-radius:10px; border:1px solid var(--hairline); font-family:inherit; font-size:0.84rem;"
-            />
-          </div>
-        `;
-      }).join("");
-    }
+      const posterFrame = document.getElementById("posterFrame");
+      if (posterFrame) {
+        posterFrame.addEventListener("mousemove", (e) => {
+          const rect = posterFrame.getBoundingClientRect();
+          const nx = (e.clientX - rect.left) / rect.width - 0.5;
+          const ny = (e.clientY - rect.top) / rect.height - 0.5;
+          posterFrame.style.transform = `perspective(700px) rotateY(${(nx * 10).toFixed(2)}deg) rotateX(${(-ny * 10).toFixed(2)}deg)`;
+        });
+        posterFrame.addEventListener("mouseleave", () => {
+          posterFrame.style.transform = "perspective(700px) rotateY(0deg) rotateX(0deg)";
+        });
+      }
 
-    document.getElementById("openStagerBtn").addEventListener("click", () => {
-      renderDrawer();
-      drawer.classList.add("open");
-      drawer.setAttribute("aria-hidden", "false");
-    });
+      // June 19 Drop 03 Guesstimate Countdown
+      const COUNTDOWN_TARGET = new Date("2027-06-19T16:00:00Z").getTime();
+      function updateCountdown() {
+        const diff = Math.max(0, COUNTDOWN_TARGET - Date.now());
+        const days = Math.floor(diff / 86400000);
+        const hrs = Math.floor((diff % 86400000) / 3600000);
+        const mins = Math.floor((diff % 3600000) / 60000);
+        const secs = Math.floor((diff % 60000) / 1000);
+        const dEl = document.getElementById("cdDays");
+        const hEl = document.getElementById("cdHours");
+        const mEl = document.getElementById("cdMins");
+        const sEl = document.getElementById("cdSecs");
+        if (dEl) dEl.textContent = String(days).padStart(2, "0");
+        if (hEl) hEl.textContent = String(hrs).padStart(2, "0");
+        if (mEl) mEl.textContent = String(mins).padStart(2, "0");
+        if (sEl) sEl.textContent = String(secs).padStart(2, "0");
+      }
 
-    document.getElementById("closeStagerBtn").addEventListener("click", () => {
-      drawer.classList.remove("open");
-      drawer.setAttribute("aria-hidden", "true");
-    });
+      // Procedural Miami Night Ride / GTA Vice Cruise Synthwave Engine (Web Audio API — zero external files)
+      let pulseCtx = null;
+      let pulseTimer = null;
+      let pulseActive = false;
+      let pulseEnergy = 0;
+      let nightStep = 0;
+      let snareNoiseBuffer = null;
+      const pulseWaves = [];
 
-    drawer.addEventListener("click", (e) => {
-      if (e.target === drawer) {
-        drawer.classList.remove("open");
+      // 4-Bar Miami Minor Progression: Fm9 -> Dbmaj7 -> Abmaj7 -> Eb6 (16 steps per bar = 64 steps)
+      const NIGHT_CHORDS = [
+        { bass: 43.65, pad: [174.61, 207.65, 261.63, 311.13], arp: [349.23, 415.30, 523.25, 622.25] }, // Fm9
+        { bass: 34.65, pad: [138.59, 174.61, 207.65, 261.63], arp: [277.18, 349.23, 415.30, 523.25] }, // Dbmaj7
+        { bass: 51.91, pad: [207.65, 261.63, 311.13, 392.00], arp: [415.30, 523.25, 622.25, 783.99] }, // Abmaj7
+        { bass: 38.89, pad: [155.56, 196.00, 233.08, 261.63], arp: [311.13, 392.00, 466.16, 622.25] }  // Eb6
+      ];
+
+      function ensureSnareBuffer(ctx) {
+        if (snareNoiseBuffer) return snareNoiseBuffer;
+        const len = Math.floor(ctx.sampleRate * 0.24);
+        const buf = ctx.createBuffer(1, len, ctx.sampleRate);
+        const data = buf.getChannelData(0);
+        for (let i = 0; i < len; i++) {
+          data[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 1.45);
+        }
+        snareNoiseBuffer = buf;
+        return buf;
+      }
+
+      function playNightKick(ctx, now) {
+        const subOsc = ctx.createOscillator();
+        const clickOsc = ctx.createOscillator();
+        const subGain = ctx.createGain();
+        const clickGain = ctx.createGain();
+
+        subOsc.type = "sine";
+        subOsc.frequency.setValueAtTime(118, now);
+        subOsc.frequency.exponentialRampToValueAtTime(36, now + 0.28);
+
+        clickOsc.type = "triangle";
+        clickOsc.frequency.setValueAtTime(210, now);
+        clickOsc.frequency.exponentialRampToValueAtTime(52, now + 0.08);
+
+        subGain.gain.setValueAtTime(0.001, now);
+        subGain.gain.linearRampToValueAtTime(0.24, now + 0.012);
+        subGain.gain.exponentialRampToValueAtTime(0.001, now + 0.34);
+
+        clickGain.gain.setValueAtTime(0.001, now);
+        clickGain.gain.linearRampToValueAtTime(0.09, now + 0.006);
+        clickGain.gain.exponentialRampToValueAtTime(0.001, now + 0.09);
+
+        subOsc.connect(subGain);
+        clickOsc.connect(clickGain);
+        subGain.connect(ctx.destination);
+        clickGain.connect(ctx.destination);
+
+        subOsc.start(now);
+        clickOsc.start(now);
+        subOsc.stop(now + 0.36);
+        clickOsc.stop(now + 0.1);
+      }
+
+      function playGatedViceSnare(ctx, now) {
+        const noise = ctx.createBufferSource();
+        noise.buffer = ensureSnareBuffer(ctx);
+        const filter = ctx.createBiquadFilter();
+        filter.type = "bandpass";
+        filter.frequency.setValueAtTime(1650, now);
+        filter.Q.setValueAtTime(0.9, now);
+
+        const nGain = ctx.createGain();
+        nGain.gain.setValueAtTime(0.001, now);
+        nGain.gain.linearRampToValueAtTime(0.13, now + 0.008);
+        nGain.gain.setValueAtTime(0.11, now + 0.11); // 80s gated reverb plateau
+        nGain.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
+
+        const body = ctx.createOscillator();
+        const bGain = ctx.createGain();
+        body.type = "triangle";
+        body.frequency.setValueAtTime(195, now);
+        body.frequency.exponentialRampToValueAtTime(92, now + 0.11);
+        bGain.gain.setValueAtTime(0.11, now);
+        bGain.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
+
+        noise.connect(filter);
+        filter.connect(nGain);
+        nGain.connect(ctx.destination);
+
+        body.connect(bGain);
+        bGain.connect(ctx.destination);
+
+        noise.start(now);
+        body.start(now);
+        body.stop(now + 0.13);
+      }
+
+      function playCruisingHat(ctx, now, openHat) {
+        const noise = ctx.createBufferSource();
+        noise.buffer = ensureSnareBuffer(ctx);
+        const hp = ctx.createBiquadFilter();
+        hp.type = "highpass";
+        hp.frequency.setValueAtTime(6800, now);
+        const gain = ctx.createGain();
+        const dur = openHat ? 0.13 : 0.045;
+        gain.gain.setValueAtTime(openHat ? 0.045 : 0.026, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + dur);
+
+        noise.connect(hp);
+        hp.connect(gain);
+        gain.connect(ctx.destination);
+        noise.start(now);
+        noise.stop(now + dur + 0.01);
+      }
+
+      function playRollingAnalogBass(ctx, now, freq, accent) {
+        const osc = ctx.createOscillator();
+        const sub = ctx.createOscillator();
+        const filter = ctx.createBiquadFilter();
+        const gain = ctx.createGain();
+
+        osc.type = "sawtooth";
+        osc.frequency.setValueAtTime(freq * 2, now);
+        sub.type = "sine";
+        sub.frequency.setValueAtTime(freq, now);
+
+        filter.type = "lowpass";
+        filter.frequency.setValueAtTime(accent ? 620 : 380, now);
+        filter.frequency.exponentialRampToValueAtTime(135, now + 0.14);
+        filter.Q.setValueAtTime(3.2, now);
+
+        gain.gain.setValueAtTime(0.001, now);
+        gain.gain.linearRampToValueAtTime(accent ? 0.14 : 0.1, now + 0.012);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
+
+        osc.connect(filter);
+        sub.connect(filter);
+        filter.connect(gain);
+        gain.connect(ctx.destination);
+
+        osc.start(now);
+        sub.start(now);
+        osc.stop(now + 0.16);
+        sub.stop(now + 0.16);
+      }
+
+      function playViceDuskPad(ctx, now, notes) {
+        const filter = ctx.createBiquadFilter();
+        filter.type = "lowpass";
+        filter.frequency.setValueAtTime(1150, now);
+
+        const master = ctx.createGain();
+        master.gain.setValueAtTime(0.001, now);
+        master.gain.linearRampToValueAtTime(0.075, now + 0.45);
+        master.gain.setValueAtTime(0.065, now + 1.8);
+        master.gain.exponentialRampToValueAtTime(0.001, now + 2.45);
+
+        filter.connect(master);
+        master.connect(ctx.destination);
+
+        notes.forEach((freq, idx) => {
+          const osc = ctx.createOscillator();
+          osc.type = idx % 2 === 0 ? "sawtooth" : "triangle";
+          osc.frequency.setValueAtTime(freq, now);
+          osc.detune.setValueAtTime((idx - 1.5) * 7, now); // Lush stereo-like analog chorus drift
+          osc.connect(filter);
+          osc.start(now);
+          osc.stop(now + 2.5);
+        });
+      }
+
+      function playNeonLeadArp(ctx, now, freq) {
+        const osc = ctx.createOscillator();
+        const filter = ctx.createBiquadFilter();
+        const gain = ctx.createGain();
+
+        osc.type = "triangle";
+        osc.frequency.setValueAtTime(freq, now);
+
+        filter.type = "lowpass";
+        filter.frequency.setValueAtTime(2400, now);
+        filter.frequency.exponentialRampToValueAtTime(680, now + 0.26);
+
+        gain.gain.setValueAtTime(0.001, now);
+        gain.gain.linearRampToValueAtTime(0.048, now + 0.015);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
+
+        osc.connect(filter);
+        filter.connect(gain);
+        gain.connect(ctx.destination);
+
+        osc.start(now);
+        osc.stop(now + 0.32);
+      }
+
+      const pulseBtn = document.getElementById("pulseAudioBtn");
+      if (pulseBtn) {
+        pulseBtn.addEventListener("click", () => {
+          try {
+            if (!pulseActive) {
+              const AudioCtx = window.AudioContext || window.webkitAudioContext;
+              if (!AudioCtx) return;
+              if (!pulseCtx) pulseCtx = new AudioCtx();
+              if (pulseCtx.state === "suspended") pulseCtx.resume();
+
+              nightStep = 0;
+              const runNightRideStep = () => {
+                if (!pulseActive || !pulseCtx) return;
+                const now = pulseCtx.currentTime;
+                const barIdx = Math.floor(nightStep / 16) % NIGHT_CHORDS.length;
+                const stepInBar = nightStep % 16;
+                const chord = NIGHT_CHORDS[barIdx];
+
+                // GTA / Miami Night Ride Drum Groove (100 BPM 16th-note grid)
+                if (stepInBar === 0 || stepInBar === 8 || stepInBar === 10) {
+                  playNightKick(pulseCtx, now);
+                  pulseEnergy = stepInBar === 10 ? 0.78 : 1.0;
+                  if (stepInBar === 0 || stepInBar === 8) {
+                    pulseWaves.push({ progress: 0 });
+                  }
+                }
+
+                if (stepInBar === 4 || stepInBar === 12) {
+                  playGatedViceSnare(pulseCtx, now);
+                  pulseEnergy = Math.max(pulseEnergy, 0.62);
+                }
+
+                if (stepInBar % 2 === 0) {
+                  playCruisingHat(pulseCtx, now, stepInBar % 4 === 2);
+                }
+
+                // Driving off-beat & 8th-note Miami synth bassline
+                if (stepInBar % 2 === 0 || stepInBar === 7 || stepInBar === 15) {
+                  const octaveLift = (stepInBar === 6 || stepInBar === 14) ? 2 : 1;
+                  playRollingAnalogBass(pulseCtx, now, chord.bass * octaveLift, stepInBar % 4 === 2);
+                }
+
+                // Lush dusk synth pad swell at top of each bar
+                if (stepInBar === 0) {
+                  playViceDuskPad(pulseCtx, now, chord.pad);
+                }
+
+                // Hypnotic GTA night-drive arpeggio melody
+                const arpPattern = [0, -1, 1, 2, -1, 3, 2, 1, 0, -1, 2, 3, -1, 2, 1, -1];
+                const arpIdx = arpPattern[stepInBar];
+                if (arpIdx >= 0) {
+                  playNeonLeadArp(pulseCtx, now, chord.arp[arpIdx]);
+                }
+
+                nightStep = (nightStep + 1) % 64;
+              };
+
+              pulseActive = true;
+              pulseBtn.textContent = "♪ Night Ride: ON";
+              pulseBtn.classList.add("bg-[var(--cyan)]/20", "shadow-[0_0_22px_rgba(92,225,230,0.6)]", "text-white");
+              runNightRideStep();
+              pulseTimer = window.setInterval(runNightRideStep, 150); // ~100 BPM 16th notes
+            } else {
+              pulseActive = false;
+              pulseEnergy = 0;
+              pulseBtn.textContent = "♪ Night Ride: OFF";
+              pulseBtn.classList.remove("bg-[var(--cyan)]/20", "shadow-[0_0_22px_rgba(92,225,230,0.6)]", "text-white");
+              if (pulseTimer) window.clearInterval(pulseTimer);
+            }
+          } catch (err) {
+            pulseActive = false;
+            pulseEnergy = 0;
+            pulseBtn.textContent = "♪ Night Ride: OFF";
+          }
+        });
+      }
+
+      // Secondary Streaming Deck Switcher
+      document.querySelectorAll("[data-stream-pack]").forEach((pill) => {
+        pill.addEventListener("click", () => {
+          const key = pill.getAttribute("data-stream-pack");
+          document.querySelectorAll("[data-stream-pack]").forEach((p) => {
+            p.className = p === pill
+              ? "stream-pill btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full bg-[var(--cyan)]/20 text-[var(--cyan)] border border-[var(--cyan)]/60 cursor-pointer"
+              : "stream-pill btn-press font-mono-tech text-xs px-3.5 py-1.5 rounded-full border border-[var(--line)] text-[var(--muted)] hover:text-white cursor-pointer";
+          });
+          document.getElementById("streamDeckSlot").textContent = key;
+          const launch = document.getElementById("streamDeckLaunch");
+          launch.setAttribute("data-whop-link", key);
+          applyWhopLinks();
+        });
+      });
+
+      // Whop Link Stager Drawer
+      const drawer = document.getElementById("stagerDrawer");
+      function openDrawer() {
+        const links = loadLinks();
+        const slotRows = document.getElementById("slotRows");
+        if (slotRows) {
+          slotRows.innerHTML = WHOP_SLOTS.map((slot) => {
+            const val = (links[slot.key] || "").trim();
+            return `
+              <div class="rounded-2xl border border-[var(--line)] bg-black/45 p-3.5 space-y-2">
+                <div class="flex items-center justify-between gap-2 font-mono-tech text-xs">
+                  <span class="text-white font-medium">${escapeHtml(slot.label)}</span>
+                  <span class="px-2 py-0.5 rounded-full text-[10px] ${val ? "bg-[var(--cyan)]/20 text-[var(--cyan)]" : "bg-white/10 text-[var(--muted)]"}">
+                    ${val ? "LIVE URL" : "STAGED"}
+                  </span>
+                </div>
+                <input
+                  type="url"
+                  data-whop-input="${escapeHtml(slot.key)}"
+                  value="${escapeHtml(val)}"
+                  placeholder="https://whop.com/checkout/..."
+                  class="w-full rounded-xl bg-black/60 border border-[var(--line)] px-3 py-2 font-mono-tech text-xs text-white focus:outline-none focus:border-[var(--cyan)]"
+                />
+              </div>
+            `;
+          }).join("");
+        }
+        if (drawer) {
+          drawer.classList.remove("hidden");
+          drawer.classList.add("flex");
+          drawer.setAttribute("aria-hidden", "false");
+        }
+      }
+
+      function closeDrawer() {
+        drawer.classList.add("hidden");
+        drawer.classList.remove("flex");
         drawer.setAttribute("aria-hidden", "true");
       }
-    });
 
-    document.getElementById("saveSlotsBtn").addEventListener("click", () => {
-      const next = {};
-      document.querySelectorAll("[data-slot-input]").forEach((input) => {
-        next[input.dataset.slotInput] = input.value.trim();
+      document.getElementById("openStagerBtn").addEventListener("click", openDrawer);
+      document.getElementById("closeStagerBtn").addEventListener("click", closeDrawer);
+      drawer.addEventListener("click", (e) => { if (e.target === drawer) closeDrawer(); });
+
+      document.getElementById("saveSlotsBtn").addEventListener("click", () => {
+        const next = {};
+        document.querySelectorAll("[data-whop-input]").forEach((inp) => {
+          next[inp.getAttribute("data-whop-input")] = inp.value.trim();
+        });
+        memoryLinks = next;
+        writeStorage(STORAGE_KEY, next);
+        applyWhopLinks();
+        renderStoreSides();
+        renderSingleLineRack();
+        openDrawer();
       });
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
-      applyLinksToPage();
-      renderDrawer();
-    });
 
-    document.getElementById("exportSlotsBtn").addEventListener("click", () => {
-      const links = loadLinks();
-      const snippet =
-        "const SECTION3_WHOP_LINKS = " + JSON.stringify(links, null, 2) + ";
-" +
-        "localStorage.setItem('section3_whop_links_v1', JSON.stringify(SECTION3_WHOP_LINKS));";
-      document.getElementById("exportBox").value = snippet;
-    });
+      document.getElementById("exportSlotsBtn").addEventListener("click", () => {
+        const links = loadLinks();
+        document.getElementById("exportBox").value =
+          "const SECTION3_WHOP_LINKS = " + JSON.stringify(links, null, 2) + ";\n" +
+          "localStorage.setItem('section3_whop_links_v1', JSON.stringify(SECTION3_WHOP_LINKS));";
+      });
 
-    // Courtside form
-    document.getElementById("courtsideForm").addEventListener("submit", (e) => {
-      e.preventDefault();
-      const entry = {
-        email: document.getElementById("csEmail").value.trim(),
-        phone: document.getElementById("csPhone").value.trim(),
-        gamerTag: document.getElementById("csTag").value.trim(),
-        savedAt: new Date().toISOString()
-      };
-      const existing = JSON.parse(localStorage.getItem(COURTSIDE_KEY) || "[]");
-      existing.push(entry);
-      localStorage.setItem(COURTSIDE_KEY, JSON.stringify(existing));
-      document.getElementById("csStatus").textContent = `Saved ${entry.gamerTag} locally for Courtside 2K alerts.`;
-      e.target.reset();
-    });
+      // Clean single-file HTML serializer & 1-click index.html downloader (bakes any staged Whop URLs in)
+      function buildCleanIndexHtml() {
+        const clone = document.documentElement.cloneNode(true);
+        clone.querySelectorAll("head style").forEach((styleEl) => {
+          if (styleEl.id !== "section3CoreStyles") styleEl.remove();
+        });
+        ["singleRackTrack", "sideAGrid", "sideBGrid", "sideCGrid", "slotRows"].forEach((id) => {
+          const el = clone.querySelector("#" + id);
+          if (el) el.innerHTML = "";
+        });
+        const clonedDrawer = clone.querySelector("#stagerDrawer");
+        if (clonedDrawer) {
+          clonedDrawer.className = "fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm justify-end";
+          clonedDrawer.setAttribute("aria-hidden", "true");
+        }
+        const clonedPulse = clone.querySelector("#pulseAudioBtn");
+        if (clonedPulse) {
+          clonedPulse.textContent = "♪ Night Ride: OFF";
+          clonedPulse.className = "btn-press font-mono-tech text-xs px-3.5 py-2 rounded-full border border-[var(--cyan)]/60 text-[var(--cyan)] hover:bg-[var(--cyan)]/10 cursor-pointer";
+        }
+        const scriptEl = clone.querySelector("#section3AppScript");
+        if (scriptEl) {
+          const currentLinks = loadLinks();
+          scriptEl.textContent = scriptEl.textContent.replace(
+            /const BAKED_WHOP_LINKS = \{[\s\S]*?\}; \/\/ BAKED_LINKS_MARKER/,
+            "const BAKED_WHOP_LINKS = " + JSON.stringify(currentLinks, null, 2) + "; // BAKED_LINKS_MARKER"
+          );
+        }
+        return "<!DOCTYPE html>\n" + clone.outerHTML;
+      }
 
-    renderRack();
-    applyLinksToPage();
+      function triggerIndexHtmlDownload() {
+        const htmlContent = buildCleanIndexHtml();
+        const blob = new Blob([htmlContent], { type: "text/html;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "index.html";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        window.setTimeout(() => URL.revokeObjectURL(url), 1500);
+        const msg = document.getElementById("exportStatusMsg");
+        if (msg) msg.textContent = "Downloaded clean index.html with staged Whop links baked in.";
+      }
+
+      // Hide helper download button automatically when live on github.io
+      const topDownloadBtn = document.getElementById("topDownloadHtmlBtn");
+      if (topDownloadBtn) {
+        if (/\.github\.io$/i.test(window.location.hostname || "")) {
+          topDownloadBtn.classList.add("hidden");
+        } else {
+          topDownloadBtn.addEventListener("click", triggerIndexHtmlDownload);
+        }
+      }
+
+      const drawerDownloadBtn = document.getElementById("drawerDownloadHtmlBtn");
+      if (drawerDownloadBtn) {
+        drawerDownloadBtn.addEventListener("click", triggerIndexHtmlDownload);
+      }
+
+      const copyFullHtmlBtn = document.getElementById("copyFullHtmlBtn");
+      if (copyFullHtmlBtn) {
+        copyFullHtmlBtn.addEventListener("click", () => {
+          const fullHtml = buildCleanIndexHtml();
+          const exportBox = document.getElementById("exportBox");
+          const msg = document.getElementById("exportStatusMsg");
+          if (exportBox) {
+            exportBox.value = fullHtml;
+            exportBox.focus();
+            exportBox.select();
+            try {
+              document.execCommand("copy");
+              if (msg) msg.textContent = "Full index.html copied to clipboard.";
+            } catch (err) {
+              if (msg) msg.textContent = "Full HTML placed in box below — press Ctrl+C to copy.";
+            }
+          }
+        });
+      }
+
+      // Courtside Gamer Tag Form (Email, Phone Number, Gamer Tag ONLY)
+      function loadRoster() {
+        const saved = readStorage(COURTSIDE_KEY, null);
+        return Array.isArray(saved) ? saved : memoryRoster;
+      }
+
+      function updateRosterBadge() {
+        const badge = document.getElementById("rosterBadge");
+        if (badge) {
+          const count = loadRoster().length;
+          badge.textContent = `${count} Rostered Locally`;
+        }
+      }
+
+      const courtsideForm = document.getElementById("courtsideForm");
+      if (courtsideForm) {
+        courtsideForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const email = (document.getElementById("csEmail").value || "").trim();
+          const phone = (document.getElementById("csPhone").value || "").trim();
+          const tag = (document.getElementById("csTag").value || "").trim();
+          const status = document.getElementById("csStatus");
+
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            status.textContent = "Enter a valid email address.";
+            return;
+          }
+          if (phone.replace(/\D/g, "").length < 7) {
+            status.textContent = "Enter a valid phone number.";
+            return;
+          }
+          if (tag.length < 2) {
+            status.textContent = "Enter your PSN, Xbox, or 2K Gamer Tag.";
+            return;
+          }
+
+          const code = "S3-2K-" + Math.floor(1000 + Math.random() * 9000);
+          const nextRoster = loadRoster().concat([{ email, phone, tag, code, ts: new Date().toISOString() }]);
+          memoryRoster = nextRoster;
+          writeStorage(COURTSIDE_KEY, nextRoster);
+          updateRosterBadge();
+          status.textContent = `Locked: ${tag} (${code}) — Courtside spot saved.`;
+          courtsideForm.reset();
+        });
+      }
+
+      // Full-Bleed Miami Vice Art Deco Skyline + Outrun Sun + 2K Court + 3D Pulse-Reactive Spheres Canvas
+      const canvas = document.getElementById("courtCanvas");
+      const ctx = canvas ? canvas.getContext("2d") : null;
+      let cw = 0;
+      let ch = 0;
+
+      // Generate Art Deco Miami Vice skyline towers
+      const farTowers = Array.from({ length: 24 }, (_, i) => ({
+        xNorm: i / 24,
+        wNorm: 0.032 + (i % 4) * 0.008,
+        hNorm: 0.07 + ((i * 17) % 9) * 0.011
+      }));
+
+      const decoTowers = Array.from({ length: 28 }, (_, i) => ({
+        xNorm: (i / 28) * 1.02 - 0.01,
+        wNorm: 0.024 + ((i * 7) % 5) * 0.007,
+        hNorm: 0.085 + ((i * 13) % 11) * 0.016,
+        style: i % 3, // 0 = stepped Art Deco ziggurat, 1 = slant penthouse, 2 = arch crown
+        neonColor: i % 3 === 0 ? "#5ce1e6" : (i % 3 === 1 ? "#ff2e63" : "#ffd166"),
+        hasSpire: i % 4 === 0
+      }));
+
+      // 3D Volumetric Spheres
+      const bubbles3D = Array.from({ length: 30 }, (_, i) => ({
+        x: Math.random(),
+        y: Math.random(),
+        z: 0.25 + Math.random() * 0.85,
+        r: 10 + (i % 6) * 5,
+        vx: (Math.random() - 0.5) * 0.00035,
+        vy: -0.00025 - Math.random() * 0.00045,
+        phase: Math.random() * Math.PI * 2,
+        tintIdx: i % 3
+      }));
+
+      function resizeCanvas() {
+        if (!canvas || !ctx) return;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        cw = window.innerWidth;
+        ch = window.innerHeight;
+        canvas.width = Math.floor(cw * dpr);
+        canvas.height = Math.floor(ch * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function drawPalmSilhouette(baseX, baseY, height, lean, timeSec) {
+        const sway = Math.sin(timeSec * 1.3 + baseX * 0.02) * 7;
+        const topX = baseX + lean + sway;
+        const topY = baseY - height;
+
+        ctx.save();
+        ctx.strokeStyle = "#080104";
+        ctx.lineWidth = Math.max(3, height * 0.038);
+        ctx.lineCap = "round";
+        ctx.beginPath();
+        ctx.moveTo(baseX, baseY);
+        ctx.quadraticCurveTo(baseX + lean * 0.35, baseY - height * 0.55, topX, topY);
+        ctx.stroke();
+
+        const fronds = [
+          { ang: -2.55, len: 0.44 },
+          { ang: -2.05, len: 0.52 },
+          { ang: -1.55, len: 0.46 },
+          { ang: -0.95, len: 0.52 },
+          { ang: -0.45, len: 0.46 },
+          { ang: 0.12, len: 0.38 },
+          { ang: -2.95, len: 0.36 }
+        ];
+        ctx.lineWidth = Math.max(2, height * 0.022);
+        fronds.forEach((f, idx) => {
+          const fl = height * f.len;
+          const gust = Math.sin(timeSec * 1.8 + idx) * 0.06;
+          const endX = topX + Math.cos(f.ang + gust) * fl;
+          const endY = topY + Math.sin(f.ang + gust) * fl + fl * 0.28;
+          ctx.beginPath();
+          ctx.moveTo(topX, topY);
+          ctx.quadraticCurveTo(
+            topX + Math.cos(f.ang + gust) * fl * 0.55,
+            topY + Math.sin(f.ang + gust) * fl * 0.35,
+            endX,
+            endY
+          );
+          ctx.stroke();
+        });
+        ctx.restore();
+      }
+
+      function renderCourtBackdrop(nowMs) {
+        if (!ctx || !cw || !ch) {
+          window.requestAnimationFrame(renderCourtBackdrop);
+          return;
+        }
+        const t = nowMs * 0.001;
+        pulseEnergy *= 0.92;
+        const theme = SWATCH_THEMES[activeSwatch] || SWATCH_THEMES.crimson;
+        const horizonY = ch * 0.47;
+
+        // 1. Tropical Miami Vice Dusk Sky Gradient
+        const skyGrad = ctx.createLinearGradient(0, 0, 0, horizonY);
+        skyGrad.addColorStop(0, "#09020a");
+        skyGrad.addColorStop(0.42, "#20061a");
+        skyGrad.addColorStop(0.78, "#4b0c29");
+        skyGrad.addColorStop(1, "#85183c");
+        ctx.fillStyle = skyGrad;
+        ctx.fillRect(0, 0, cw, horizonY + 2);
+
+        // 2. Sliced Retro Outrun Sunset Disc
+        const sunR = Math.min(cw, ch) * (0.16 + pulseEnergy * 0.014);
+        const sunX = cw * 0.5;
+        const sunY = horizonY - sunR * 0.22;
+
+        const sunGlow = ctx.createRadialGradient(sunX, sunY, sunR * 0.2, sunX, sunY, sunR * 2.4);
+        sunGlow.addColorStop(0, "rgba(255, 72, 126, 0.48)");
+        sunGlow.addColorStop(0.45, "rgba(255, 166, 92, 0.2)");
+        sunGlow.addColorStop(1, "rgba(9, 2, 5, 0)");
+        ctx.fillStyle = sunGlow;
+        ctx.fillRect(0, 0, cw, horizonY);
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(sunX, sunY, sunR, 0, Math.PI * 2);
+        ctx.clip();
+        const discGrad = ctx.createLinearGradient(sunX, sunY - sunR, sunX, sunY + sunR);
+        discGrad.addColorStop(0, "#ffd166");
+        discGrad.addColorStop(0.52, "#ff5e7e");
+        discGrad.addColorStop(1, "#c9184a");
+        ctx.fillStyle = discGrad;
+        ctx.fillRect(sunX - sunR, sunY - sunR, sunR * 2, sunR * 2);
+
+        // Horizontal Vice blind cutouts across lower half of sun
+        ctx.fillStyle = "#3a0920";
+        for (let s = 0; s < 7; s++) {
+          const sliceY = sunY + s * (sunR * 0.13);
+          const sliceH = 1.8 + s * 1.15;
+          ctx.fillRect(sunX - sunR, sliceY, sunR * 2, sliceH);
+        }
+        ctx.restore();
+
+        // 3. Far Biscayne Misty Skyline Layer
+        ctx.fillStyle = "rgba(24, 5, 18, 0.72)";
+        farTowers.forEach((ft) => {
+          const bx = ft.xNorm * cw;
+          const bw = ft.wNorm * cw;
+          const bh = ft.hNorm * ch;
+          ctx.fillRect(bx, horizonY - bh, bw, bh);
+        });
+
+        // 4. Foreground Art Deco Miami Skyline with Neon Piping & Penthouse Windows
+        decoTowers.forEach((tw, idx) => {
+          const bx = tw.xNorm * cw;
+          const bw = Math.max(18, tw.wNorm * cw);
+          const bh = tw.hNorm * ch * (1 + pulseEnergy * 0.035);
+          const topY = horizonY - bh;
+
+          ctx.fillStyle = "#0e0309";
+          ctx.fillRect(bx, topY, bw, bh);
+
+          if (tw.style === 0) {
+            // Art Deco Ziggurat crown
+            ctx.fillRect(bx + bw * 0.16, topY - 8, bw * 0.68, 8);
+            ctx.fillRect(bx + bw * 0.32, topY - 15, bw * 0.36, 7);
+          } else if (tw.style === 1) {
+            // Slanted Brickell roof
+            ctx.beginPath();
+            ctx.moveTo(bx, topY);
+            ctx.lineTo(bx + bw, topY - 12);
+            ctx.lineTo(bx + bw, topY);
+            ctx.closePath();
+            ctx.fill();
+          }
+
+          if (tw.hasSpire) {
+            ctx.strokeStyle = tw.neonColor;
+            ctx.lineWidth = 1.4;
+            ctx.beginPath();
+            ctx.moveTo(bx + bw * 0.5, topY - 15);
+            ctx.lineTo(bx + bw * 0.5, topY - 28);
+            ctx.stroke();
+          }
+
+          // Vertical & roofline neon trim
+          ctx.strokeStyle = idx % 4 === 0 ? theme.accent : tw.neonColor;
+          ctx.globalAlpha = 0.52 + pulseEnergy * 0.35;
+          ctx.lineWidth = 1.3;
+          ctx.strokeRect(bx + 1, topY + 1, bw - 2, bh - 1);
+          ctx.globalAlpha = 1;
+
+          // Lit penthouse window grid
+          ctx.fillStyle = idx % 2 === 0 ? "rgba(92, 225, 230, 0.34)" : "rgba(255, 209, 102, 0.32)";
+          const cols = Math.max(2, Math.floor(bw / 8));
+          const rows = Math.max(3, Math.floor(bh / 12));
+          for (let r = 1; r < rows; r += 2) {
+            for (let c = 0; c < cols; c++) {
+              if ((r + c + idx) % 3 === 0) {
+                ctx.fillRect(bx + 3 + c * 6, topY + 5 + r * 8, 3, 4);
+              }
+            }
+          }
+        });
+
+        // 5. Swaying Miami Palm Silhouettes Framing Left & Right Shoreline
+        const palmBaseH = Math.min(cw, ch) * 0.19;
+        drawPalmSilhouette(cw * 0.06, horizonY + 4, palmBaseH, 22, t);
+        drawPalmSilhouette(cw * 0.12, horizonY + 4, palmBaseH * 0.82, 30, t + 0.8);
+        drawPalmSilhouette(cw * 0.94, horizonY + 4, palmBaseH, -22, t + 1.4);
+        drawPalmSilhouette(cw * 0.88, horizonY + 4, palmBaseH * 0.8, -28, t + 2.1);
+
+        // 6. 2K Hardwood Court Floor & Biscayne Neon Reflection Shimmer
+        const floorGrad = ctx.createLinearGradient(0, horizonY, 0, ch);
+        floorGrad.addColorStop(0, "#1c0510");
+        floorGrad.addColorStop(0.28, "#14040b");
+        floorGrad.addColorStop(1, "#070104");
+        ctx.fillStyle = floorGrad;
+        ctx.fillRect(0, horizonY, cw, ch - horizonY);
+
+        // Water/court horizon neon shimmer bars
+        for (let s = 0; s < 14; s++) {
+          const sy = horizonY + 3 + s * 3.2;
+          const sw = (1 - s / 16) * cw * 0.34 + Math.sin(t * 2.5 + s) * 18;
+          ctx.fillStyle = s % 2 === 0 ? "rgba(255, 46, 99, 0.2)" : "rgba(92, 225, 230, 0.18)";
+          ctx.fillRect(cw * 0.5 - sw * 0.5, sy, sw, 1.5);
+        }
+
+        // Perspective 2K Hardwood Lane & Three-Point Arc Lines
+        ctx.save();
+        ctx.strokeStyle = theme.accent;
+        ctx.globalAlpha = 0.2 + pulseEnergy * 0.22;
+        ctx.lineWidth = 1;
+        for (let i = -8; i <= 8; i++) {
+          ctx.beginPath();
+          ctx.moveTo(cw * 0.5 + i * (cw * 0.025), horizonY);
+          ctx.lineTo(cw * 0.5 + i * (cw * 0.14), ch);
+          ctx.stroke();
+        }
+        for (let g = 1; g <= 7; g++) {
+          const p = Math.pow(g / 7, 1.75);
+          const gy = horizonY + p * (ch - horizonY);
+          ctx.beginPath();
+          ctx.moveTo(0, gy);
+          ctx.lineTo(cw, gy);
+          ctx.stroke();
+        }
+        // Center-court 2K jump circle in perspective
+        ctx.strokeStyle = "#5ce1e6";
+        ctx.globalAlpha = 0.24 + pulseEnergy * 0.28;
+        ctx.lineWidth = 1.6;
+        ctx.beginPath();
+        ctx.ellipse(cw * 0.5, horizonY + (ch - horizonY) * 0.46, cw * 0.18, (ch - horizonY) * 0.11, 0, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.restore();
+
+        // 7. Beat-Synced Perspective Shockwave Rings across the Court
+        for (let w = pulseWaves.length - 1; w >= 0; w--) {
+          const wave = pulseWaves[w];
+          wave.progress += 0.022;
+          if (wave.progress >= 1) {
+            pulseWaves.splice(w, 1);
+            continue;
+          }
+          ctx.save();
+          ctx.strokeStyle = theme.accent;
+          ctx.globalAlpha = (1 - wave.progress) * 0.55;
+          ctx.lineWidth = 2.2;
+          ctx.beginPath();
+          ctx.ellipse(
+            cw * 0.5,
+            horizonY + (ch - horizonY) * 0.46,
+            cw * (0.06 + wave.progress * 0.46),
+            (ch - horizonY) * (0.03 + wave.progress * 0.28),
+            0,
+            0,
+            Math.PI * 2
+          );
+          ctx.stroke();
+          ctx.restore();
+        }
+
+        // 8. Depth-Sorted 3D Glossy Volumetric Spheres (Intense Beat Swell on Night Ride)
+        const palette = [theme.accent, "#5ce1e6", "#ffd166"];
+        bubbles3D
+          .slice()
+          .sort((a, b) => a.z - b.z)
+          .forEach((b) => {
+            const speedBoost = 1 + pulseEnergy * 2.6;
+            b.x += b.vx * speedBoost;
+            b.y += b.vy * speedBoost;
+            if (b.y < -0.08) b.y = 1.08;
+            if (b.x < -0.08) b.x = 1.08;
+            if (b.x > 1.08) b.x = -0.08;
+
+            const bx = b.x * cw + Math.sin(t * 1.4 + b.phase) * 14 * b.z;
+            const by = b.y * ch;
+            const swell = 1 + pulseEnergy * (0.42 * b.z);
+            const radius = b.r * b.z * swell;
+            const baseCol = palette[b.tintIdx];
+
+            ctx.save();
+            // Outer neon halo when Night Ride is pulsing
+            if (pulseEnergy > 0.04) {
+              ctx.shadowColor = baseCol;
+              ctx.shadowBlur = 18 * b.z * (0.5 + pulseEnergy);
+            }
+
+            // Off-center 3D volumetric sphere shading
+            const grad = ctx.createRadialGradient(
+              bx - radius * 0.34,
+              by - radius * 0.34,
+              radius * 0.08,
+              bx,
+              by,
+              radius
+            );
+            grad.addColorStop(0, "rgba(255, 255, 255, 0.92)");
+            grad.addColorStop(0.26, baseCol);
+            grad.addColorStop(0.74, "rgba(24, 4, 15, 0.82)");
+            grad.addColorStop(1, "rgba(92, 225, 230, 0.42)");
+
+            ctx.globalAlpha = 0.28 + b.z * 0.34 + pulseEnergy * 0.22;
+            ctx.fillStyle = grad;
+            ctx.beginPath();
+            ctx.arc(bx, by, radius, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Crisp specular glass highlight crescent
+            ctx.shadowBlur = 0;
+            ctx.globalAlpha = 0.55 + pulseEnergy * 0.3;
+            ctx.fillStyle = "#ffffff";
+            ctx.beginPath();
+            ctx.ellipse(
+              bx - radius * 0.32,
+              by - radius * 0.32,
+              radius * 0.22,
+              radius * 0.11,
+              -Math.PI / 4,
+              0,
+              Math.PI * 2
+            );
+            ctx.fill();
+            ctx.restore();
+          });
+
+        window.requestAnimationFrame(renderCourtBackdrop);
+      }
+
+      // Initialize all views & loops
+      resizeCanvas();
+      window.addEventListener("resize", resizeCanvas);
+      renderStoreSides();
+      renderSingleLineRack();
+      applyWhopLinks();
+      updateRosterBadge();
+      updateCountdown();
+      window.setInterval(updateCountdown, 1000);
+      window.requestAnimationFrame(renderCourtBackdrop);
+    })();
   </script>
-</body>
-</html>
+
+</body></html>
